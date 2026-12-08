@@ -191,6 +191,19 @@ section{padding-block:48px}
 .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:16px}
 .flow div{display:flex;gap:10px;align-items:center;background:var(--key);border:1px dashed var(--edge);border-radius:14px;padding:12px 14px;font-size:15px;min-width:0}
 .flow b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--sun);color:var(--onsun);font:600 14px var(--f-mono)}
+.wa-sheet{position:fixed;inset:0;z-index:20;background:rgba(5,8,18,.72);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;padding:12px}
+.wa-box{width:100%;max-width:560px;max-height:calc(100vh - 24px);overflow:auto;background:var(--sheet);border:1px solid var(--edge);border-radius:24px;padding:20px;box-shadow:0 -10px 40px rgba(0,0,0,.5);animation:waUp .22s ease-out}
+@keyframes waUp{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.wa-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
+.wa-head h3{font-size:24px}.wa-head p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.wa-x{flex:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--key);color:var(--ink);font-size:18px;cursor:pointer}
+.wa-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wa-list a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:var(--key);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:15.5px;line-height:1.5;min-width:0}
+.wa-list a:hover,.wa-list a:focus-visible{border-color:var(--wa);background:color-mix(in srgb,var(--wa) 12%,var(--key))}
+.wa-list i{font-style:normal;font-size:22px;flex:none}
+.wa-other{display:block;text-align:center;margin-top:12px;padding:12px;border-radius:14px;background:var(--wa);color:#fff;text-decoration:none;font-size:16px}
+@media (max-width:360px){.wa-list{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.wa-box{animation:none}}
 footer{border-top:1px solid var(--line);padding-block:24px 36px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 footer a{text-decoration:none}
@@ -627,6 +640,13 @@ section[id],.block[id]{scroll-margin-top:110px}
   <span>© 2026 <span class="ps">غوره ګرافیکس پروډکشن</span><span class="en">Ghora Graphics Production</span></span>
   <span><a class="js-wa" data-msg="general" href="https://wa.me/93773233182" target="_blank" rel="noopener">WhatsApp +93 773 233 182</a> · <a href="https://t.me/GhoraGraphicsProduction" target="_blank" rel="noopener">Telegram</a></span>
 </div></footer>
+<div class="wa-sheet" id="waSheet" hidden role="dialog" aria-modal="true" aria-labelledby="waSheetH">
+  <div class="wa-box">
+    <div class="wa-head"><div><h3 id="waSheetH"><span class="ps">څه خدمت غواړئ؟</span><span class="en">What do you need?</span></h3><p><span class="ps">یو وټاکئ، او پیغام به مو په واټساپ کې پخپله ولیکل شي.</span><span class="en">Pick one and your WhatsApp message is written for you.</span></p></div><button type="button" class="wa-x" id="waClose" aria-label="Close">✕</button></div>
+    <div class="wa-list"><a class="js-wa" data-msg="bot" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🤖</i><span class="ps">د ټلیګرام روباټ</span><span class="en">Telegram bot</span></a><a class="js-wa" data-msg="website" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🌐</i><span class="ps">وېبسایټ</span><span class="en">Website</span></a><a class="js-wa" data-msg="database" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🗄️</i><span class="ps">ډیټابیس او سیسټم</span><span class="en">Database & system</span></a><a class="js-wa" data-msg="custom" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">📱</i><span class="ps">موبایل اپلیکېشن</span><span class="en">Mobile app</span></a><a class="js-wa" data-msg="motion" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🎬</i><span class="ps">ویډیويي / موشن اعلان</span><span class="en">Video / motion ad</span></a><a class="js-wa" data-msg="design" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🎨</i><span class="ps">ګرافیک ډیزاین او لوګو</span><span class="en">Graphic design & logo</span></a><a class="js-wa" data-msg="voice" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🎙️</i><span class="ps">غږیز اعلان (نریشن)</span><span class="en">Voice-over</span></a><a class="js-wa" data-msg="sponsor" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">📣</i><span class="ps">سپانسر</span><span class="en">Sponsored ads</span></a><a class="js-wa" data-msg="clinic" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🦷</i><span class="ps">د غاښونو کلینیک سیستم</span><span class="en">Dental clinic system</span></a><a class="js-wa" data-msg="shop" href="https://wa.me/93773233182" target="_blank" rel="noopener"><i aria-hidden="true">🏪</i><span class="ps">د دوکان او صرافۍ سیستم</span><span class="en">Shop & exchange system</span></a></div>
+    <a class="js-wa wa-other" data-msg="other" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">بله پوښتنه لرم</span><span class="en">I have another question</span></a>
+  </div>
+</div>
 <a class="wa-float js-wa" data-msg="general" href="https://wa.me/93773233182" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 </div>
 
@@ -752,10 +772,10 @@ section[id],.block[id]{scroll-margin-top:110px}
   var MSG={
     ps:{general:"سلام، د غوره ګرافیکس په اړه پوښتنه لرم.",clinic:"سلام، د غاښونو کلینیک سیستم اخیستل غواړم.",
         "clinic-demo":"سلام، د غاښونو کلینیک سیستم وړیا ډیمو غواړم.",shop:"سلام، د دوکان او صرافۍ سیستم اخیستل غواړم.",
-        "shop-demo":"سلام، د دوکان او صرافۍ سیستم وړیا ډیمو غواړم.",design:"سلام، ګرافیک ډیزاین / موشن اعلان غواړم.",custom:"سلام، د ځان لپاره موبایل اپلیکېشن جوړول غواړم.",bot:"سلام، د ځان لپاره د ټلیګرام روباټ جوړول غواړم.",website:"سلام، د ځان لپاره وېبسایټ جوړول غواړم.",database:"سلام، د ځان لپاره ډیټابیس / سیسټم جوړول غواړم.",voice:"سلام، غږیز اعلان (نریشن) غواړم.",sponsor:"سلام، د سپانسر خدمت غواړم.",work:"سلام، ستاسو پروژې مې ولیدې. اعلان جوړول غواړم."},
+        "shop-demo":"سلام، د دوکان او صرافۍ سیستم وړیا ډیمو غواړم.",design:"سلام، ګرافیک ډیزاین (لوګو، پوسټر، بنر یا سوشل پوسټ) غواړم.",motion:"سلام، ویډیويي / موشن اعلان جوړول غواړم.",other:"سلام، د غوره ګرافیکس په اړه پوښتنه لرم.",custom:"سلام، د ځان لپاره موبایل اپلیکېشن جوړول غواړم.",bot:"سلام، د ځان لپاره د ټلیګرام روباټ جوړول غواړم.",website:"سلام، د ځان لپاره وېبسایټ جوړول غواړم.",database:"سلام، د ځان لپاره ډیټابیس / سیسټم جوړول غواړم.",voice:"سلام، غږیز اعلان (نریشن) غواړم.",sponsor:"سلام، د سپانسر خدمت غواړم.",work:"سلام، ستاسو پروژې مې ولیدې. اعلان جوړول غواړم."},
     en:{general:"Hello, I have a question about Ghora Graphics.",clinic:"Hello, I'd like to buy the Dental Clinic System.",
         "clinic-demo":"Hello, I'd like a free demo of the Dental Clinic System.",shop:"Hello, I'd like to buy the Shop & Money-Exchange System.",
-        "shop-demo":"Hello, I'd like a free demo of the Shop & Money-Exchange System.",design:"Hello, I need graphic design / a motion ad.",custom:"Hello, I'd like a mobile app built.",bot:"Hello, I'd like a Telegram bot built.",website:"Hello, I'd like a website built.",database:"Hello, I'd like a database system built.",voice:"Hello, I need a voice-over.",sponsor:"Hello, I'd like a sponsored ad campaign.",work:"Hello, I saw your work and want an ad made."}
+        "shop-demo":"Hello, I'd like a free demo of the Shop & Money-Exchange System.",design:"Hello, I need graphic design (logo, poster, banner or social post).",motion:"Hello, I'd like a video / motion ad made.",other:"Hello, I have a question about Ghora Graphics.",custom:"Hello, I'd like a mobile app built.",bot:"Hello, I'd like a Telegram bot built.",website:"Hello, I'd like a website built.",database:"Hello, I'd like a database system built.",voice:"Hello, I need a voice-over.",sponsor:"Hello, I'd like a sponsored ad campaign.",work:"Hello, I saw your work and want an ad made."}
   };
   function links(l){document.querySelectorAll('.js-wa').forEach(function(a){var m=MSG[l][a.dataset.msg]||MSG[l].general;a.href="https://wa.me/"+N+"?text="+encodeURIComponent(m)})
     document.querySelectorAll('.js-dyn').forEach(function(a){var i=+a.dataset.i,k=a.dataset.kind,m="";
@@ -772,6 +792,14 @@ section[id],.block[id]{scroll-margin-top:110px}
   if(!saved){var nl=(navigator.language||'').toLowerCase();saved=/^(ps|fa|prs)/.test(nl)?'ps':(nl&&!/^ps/.test(nl)?'en':'ps')}
   set(saved==='en'?'en':'ps');
   btn.addEventListener('click',function(){set(site.dataset.lang==='ps'?'en':'ps')});
+  (function(){var sh=document.getElementById('waSheet'),last=null;
+    function close(){sh.hidden=true;document.body.style.overflow='';if(last)last.focus()}
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.js-wa[data-msg="general"]');
+      if(a){e.preventDefault();last=a;sh.hidden=false;document.body.style.overflow='hidden';var f=sh.querySelector('.wa-list a');if(f)f.focus({preventScroll:true});return}
+      if(e.target===sh||e.target.closest('#waClose'))close();
+      else if(e.target.closest&&e.target.closest('#waSheet a'))setTimeout(close,300)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sh.hidden)close()});
+  })();
   window.ggReady=1;
 })();
 </script>
