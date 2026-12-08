@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.ghoragraphics.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.ghoragraphics.app'
+        minSdk 21
+        targetSdk 34
+        versionCode (System.getenv('VERSION_CODE') ?: '1').toInteger()
+        versionName '1.' + (System.getenv('VERSION_CODE') ?: '0')
+    }
+    signingConfigs {
+        release {
+            storeFile file('../ghora-app.keystore')
+            storePassword 'ghoragraphics-app'
+            keyAlias 'ghora'
+            keyPassword 'ghoragraphics-app'
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.release }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
