@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>html,body{margin:0}body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Ghora Graphics</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0A0E1C">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="غوره ګرافیکس">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Ghora Graphics — Dental clinic management system, shop & money-exchange system, Android apps, custom app development, graphic design and motion ads. Worldwide.">
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
@@ -214,6 +221,17 @@ section{padding-block:48px}
 .dl-u{font:12px var(--f-mono);color:var(--muted);direction:ltr;flex:none;max-width:40%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #site[data-lang="ps"] .dl-t b{font-family:var(--f-head)}
 @media (max-width:520px){.dl-u{display:none}}
+.inst{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;padding:8px 14px;background:var(--sun);color:var(--onsun);font:inherit;font-size:15px;cursor:pointer;white-space:nowrap}
+.inst-bar{position:fixed;inset-inline:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:19;max-width:560px;margin-inline:auto;display:flex;align-items:center;gap:12px;background:var(--sheet);border:1px solid var(--edge);border-radius:20px;padding:12px;box-shadow:0 14px 40px rgba(0,0,0,.55);animation:waUp .25s ease-out}
+.inst-bar img{border-radius:12px;flex:none}
+.ib-t{display:grid;min-width:0;flex:1}.ib-t b{font-weight:400;font-size:17px}.ib-t small{color:var(--muted);font-size:13.5px;line-height:1.5}
+#site[data-lang="ps"] .ib-t b{font-family:var(--f-head)}
+.ib-go{flex:none;display:inline-flex;align-items:center;gap:6px;border:0;border-radius:14px;padding:10px 14px;background:var(--sun);color:var(--onsun);font:inherit;font-size:15px;cursor:pointer}
+.ib-x{flex:none;width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:var(--key);color:var(--muted);cursor:pointer}
+.ih-steps{margin:0;padding-inline-start:22px;display:grid;gap:12px;font-size:16px;line-height:1.8}
+.ih-steps b{color:var(--sun);font-weight:600}
+@media (max-width:420px){.inst{padding:8px 11px;font-size:14px}.ib-t small{display:none}}
+@media (max-width:370px){.inst span{display:none}}
 footer{border-top:1px solid var(--line);padding-block:24px 36px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 footer a{text-decoration:none}
@@ -355,6 +373,7 @@ section[id],.block[id]{scroll-margin-top:110px}
     <a href="#fonts"><span class="ps">فونټونه</span><span class="en">Fonts</span></a>
     <a href="#ads"><span class="ps">اعلانونه</span><span class="en">Ads</span></a>
     <a href="typing.html"><span class="ps">ټایپ لوبه</span><span class="en">Typing game</span></a>
+    <button class="inst" id="instBtn" type="button" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ps">اپ</span><span class="en">App</span></button>
     <button class="lang" id="langBtn" type="button">English</button>
   </nav>
 </div></header>
@@ -651,6 +670,27 @@ section[id],.block[id]{scroll-margin-top:110px}
   <span>© 2026 <span class="ps">غوره ګرافیکس پروډکشن</span><span class="en">Ghora Graphics Production</span></span>
   <span><a class="js-wa" data-msg="general" href="https://wa.me/93773233182" target="_blank" rel="noopener">WhatsApp +93 773 233 182</a> · <a href="https://t.me/GhoraGraphicsProduction" target="_blank" rel="noopener">Telegram</a></span>
 </div></footer>
+<div class="inst-bar" id="instBar" hidden role="region" aria-label="Install app">
+  <img src="icons/icon-192.png" alt="" width="48" height="48">
+  <div class="ib-t"><b><span class="ps">غوره ګرافیکس اپ</span><span class="en">Ghora Graphics app</span></b><small><span class="ps">وړیا یې خپل موبایل ته نصب کړئ — چټک، او بې انټرنېټه هم خلاصېږي.</span><span class="en">Install it free on your phone — fast, and opens even offline.</span></small></div>
+  <button type="button" class="ib-go" id="instGo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ps">نصب کړئ</span><span class="en">Install</span></button>
+  <button type="button" class="ib-x" id="instX" aria-label="Close">✕</button>
+</div>
+<div class="wa-sheet" id="instHelp" hidden role="dialog" aria-modal="true" aria-labelledby="instHelpH">
+  <div class="wa-box">
+    <div class="wa-head"><div><h3 id="instHelpH"><span class="ps">اپ څنګه نصب کړئ؟</span><span class="en">How to install the app</span></h3><p><span class="ps">یوازې درې ګامه، او وړیا ده.</span><span class="en">Just three steps, and it's free.</span></p></div><button type="button" class="wa-x" data-close aria-label="Close">✕</button></div>
+    <ol class="ih-steps" data-os="android">
+      <li><span class="ps">دا وېبپاڼه په <b>Chrome</b> کې خلاصه کړئ. (که له فېسبوک، واټساپ یا ټلیګرام راغلي یاست، پورته ⋮ کېکاږئ او <b>Open in Chrome</b> وټاکئ.)</span><span class="en">Open this site in <b>Chrome</b>. (If you came from Facebook, WhatsApp or Telegram, tap ⋮ and choose <b>Open in Chrome</b>.)</span></li>
+      <li><span class="ps">د Chrome پورته ښي خوا کې <b>⋮</b> (درې ټکي) کېکاږئ.</span><span class="en">Tap <b>⋮</b> (three dots) at the top of Chrome.</span></li>
+      <li><span class="ps"><b>Install app</b> یا <b>Add to Home screen</b> وټاکئ، بیا <b>Install</b>. اپ به ستاسو د موبایل پر سکرین راشي.</span><span class="en">Choose <b>Install app</b> or <b>Add to Home screen</b>, then <b>Install</b>. The app appears on your home screen.</span></li>
+    </ol>
+    <ol class="ih-steps" data-os="ios">
+      <li><span class="ps">دا وېبپاڼه په <b>Safari</b> کې خلاصه کړئ.</span><span class="en">Open this site in <b>Safari</b>.</span></li>
+      <li><span class="ps">لاندې د <b>Share</b> تڼۍ (مربع له پورته غشي سره) کېکاږئ.</span><span class="en">Tap the <b>Share</b> button (square with an up arrow).</span></li>
+      <li><span class="ps"><b>Add to Home Screen</b> وټاکئ، بیا <b>Add</b>.</span><span class="en">Choose <b>Add to Home Screen</b>, then <b>Add</b>.</span></li>
+    </ol>
+  </div>
+</div>
 <div class="wa-sheet" id="waSheet" hidden role="dialog" aria-modal="true" aria-labelledby="waSheetH">
   <div class="wa-box">
     <div class="wa-head"><div><h3 id="waSheetH"><span class="ps">څه خدمت غواړئ؟</span><span class="en">What do you need?</span></h3><p><span class="ps">یو وټاکئ، او پیغام به مو په واټساپ کې پخپله ولیکل شي.</span><span class="en">Pick one and your WhatsApp message is written for you.</span></p></div><button type="button" class="wa-x" id="waClose" aria-label="Close">✕</button></div>
@@ -813,6 +853,26 @@ section[id],.block[id]{scroll-margin-top:110px}
       if(e.target===sh||e.target.closest('#waClose'))close();
       else if(e.target.closest&&e.target.closest('#waSheet a'))setTimeout(close,300)});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sh.hidden)close()});
+  })();
+  (function(){
+    var deferred=null,btn=document.getElementById('instBtn'),bar=document.getElementById('instBar'),help=document.getElementById('instHelp');
+    var ua=navigator.userAgent||'',ios=/iphone|ipad|ipod/i.test(ua),standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
+    function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+    if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+    if(standalone)return;
+    btn.hidden=false;
+    var os=ios?'ios':'android';Array.prototype.forEach.call(help.querySelectorAll('.ih-steps'),function(o){o.hidden=o.getAttribute('data-os')!==os});
+    function showBar(){if(ls('gg-inst-x'))return;setTimeout(function(){bar.hidden=false},2500)}
+    function openHelp(){help.hidden=false;document.body.style.overflow='hidden'}
+    function closeHelp(){help.hidden=true;document.body.style.overflow=''}
+    function install(){if(deferred){deferred.prompt();deferred.userChoice.then(function(c){if(c.outcome==='accepted'){bar.hidden=true;btn.hidden=true}deferred=null})}else openHelp()}
+    window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;showBar()});
+    window.addEventListener('appinstalled',function(){bar.hidden=true;btn.hidden=true;ls('gg-inst-x','1')});
+    if(ios||!('onbeforeinstallprompt' in window))showBar();
+    btn.addEventListener('click',install);document.getElementById('instGo').addEventListener('click',install);
+    document.getElementById('instX').addEventListener('click',function(){bar.hidden=true;ls('gg-inst-x','1')});
+    help.addEventListener('click',function(e){if(e.target===help||e.target.closest('[data-close]'))closeHelp()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!help.hidden)closeHelp()});
   })();
   window.ggReady=1;
 })();

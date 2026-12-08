@@ -1,0 +1,26 @@
+{
+  "name": "غوره ګرافیکس — Ghora Graphics",
+  "short_name": "غوره ګرافیکس",
+  "description": "سیستمونه، اپونه، پښتو فونټونه، اعلانونه، روباټ او وېبسایټ جوړول — Ghora Graphics",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ps",
+  "background_color": "#0A0E1C",
+  "theme_color": "#0A0E1C",
+  "categories": ["business", "productivity", "design"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "خدمتونه: روباټ، وېبسایټ، اپ", "short_name": "خدمتونه", "url": "/?source=app#build", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "سیستمونه", "short_name": "سیستمونه", "url": "/?source=app#systems", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "پښتو فونټونه", "short_name": "فونټونه", "url": "/?source=app#fonts", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "ټایپ لوبه", "short_name": "ټایپ لوبه", "url": "/typing.html", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
