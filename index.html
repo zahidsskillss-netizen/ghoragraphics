@@ -715,7 +715,7 @@ section[id],.block[id]{scroll-margin-top:110px}
   function L(ps,en){return '<span class="ps">'+ps+'</span><span class="en">'+en+'</span>'}
   function media(u,soonPs,soonEn){
     var id=ytId(u);
-    if(id)return '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg"><button type="button" data-yt="'+id+'" aria-label="Play video"><span class="playb"></span></button>';
+    if(id)return '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg?v=20261208" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg?v=20261208\'"><button type="button" data-yt="'+id+'" aria-label="Play video"><span class="playb"></span></button>';
     if(u&&/\.(mp4|webm)$/i.test(u))return '<video src="'+u+'" controls preload="none" playsinline></video>';
     return '<div class="soonv"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'+L(soonPs,soonEn)+'</div>';
   }
@@ -789,7 +789,10 @@ section[id],.block[id]{scroll-margin-top:110px}
   }
   function set(l){site.dataset.lang=l;site.dir=l==='ps'?'rtl':'ltr';document.documentElement.lang=l;btn.textContent=l==='ps'?'English':'پښتو';links(l);try{localStorage.setItem('gg-lang',l)}catch(e){}}
   var saved=null;try{saved=localStorage.getItem('gg-lang')}catch(e){}
-  if(!saved){var nl=(navigator.language||'').toLowerCase();saved=/^(ps|fa|prs)/.test(nl)?'ps':(nl&&!/^ps/.test(nl)?'en':'ps')}
+  if(!saved){var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+    var langs=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).join(",").toLowerCase();
+    /* افغانستان او پاکستان، یا د پښتو/دري ژبې موبایل → پښتو؛ نور هېوادونه → انګلیسي */
+    saved=(/^(asia\/kabul|asia\/karachi)$/i.test(tz)||/(^|,)(ps|fa|prs|pbt|pbu)/.test(langs))?'ps':'en'}
   set(saved==='en'?'en':'ps');
   btn.addEventListener('click',function(){set(site.dataset.lang==='ps'?'en':'ps')});
   (function(){var sh=document.getElementById('waSheet'),last=null;
