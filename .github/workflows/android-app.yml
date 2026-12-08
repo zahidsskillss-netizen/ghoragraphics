@@ -18,10 +18,20 @@ jobs:
       - name: Build APK
         working-directory: android
         env: { VERSION_CODE: '${{ github.run_number }}' }
-        run: gradle --no-daemon assembleRelease
+        run: |
+          set -o pipefail
+          gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee ../build.log
       - name: Publish APK to release
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           cp android/app/build/outputs/apk/release/app-release.apk ghora-graphics.apk
           gh release view app --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create app --repo "$GITHUB_REPOSITORY" --title "Ghora Graphics app" --notes "د غوره ګرافیکس اندروید اپ — Ghora Graphics Android app"
           gh release upload app ghora-graphics.apk --clobber --repo "$GITHUB_REPOSITORY"
+      - name: Save build log on failure
+        if: failure()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          touch build.log
+          gh release view ci-log --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create ci-log --repo "$GITHUB_REPOSITORY" --prerelease --title "CI log" --notes "build log"
+          tail -c 60000 build.log > build-log.txt
+          gh release upload ci-log build-log.txt --clobber --repo "$GITHUB_REPOSITORY"
