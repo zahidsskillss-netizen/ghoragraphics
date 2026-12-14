@@ -232,6 +232,9 @@ section{padding-block:48px}
 .ih-steps b{color:var(--sun);font-weight:600}
 @media (max-width:420px){.inst{padding:8px 11px;font-size:14px}.ib-t small{display:none}}
 @media (max-width:370px){.inst span{display:none}}
+section.solo{padding-block:26px}
+section.solo .block,section.solo .ad{margin-top:0}
+#voice,#work,#sponsor,#design{scroll-margin-top:84px}
 footer{border-top:1px solid var(--line);padding-block:24px 36px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 footer a{text-decoration:none}
@@ -368,11 +371,13 @@ section[id],.block[id]{scroll-margin-top:110px}
 <header><div class="wrap bar">
   <a class="brand" href="#top"><img src="data:image/webp;base64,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" alt="Ghora Graphics" width="37" height="40"><b><span class="ps">غوره ګرافیکس</span><span class="en">Ghora Graphics</span></b></a>
   <nav>
-    <a href="#systems"><span class="ps">سیستمونه</span><span class="en">Systems</span></a>
     <a href="#apps"><span class="ps">اپونه</span><span class="en">Apps</span></a>
-    <a href="#fonts"><span class="ps">فونټونه</span><span class="en">Fonts</span></a>
-    <a href="#ads"><span class="ps">اعلانونه</span><span class="en">Ads</span></a>
+    <a href="#voice"><span class="ps">غږیز اعلانونه</span><span class="en">Voice-over</span></a>
+    <a href="#build"><span class="ps">روباټ او وېبسایټ</span><span class="en">Bots &amp; sites</span></a>
+    <a href="#work"><span class="ps">پروژې</span><span class="en">Work</span></a>
     <a href="typing.html"><span class="ps">ټایپ لوبه</span><span class="en">Typing game</span></a>
+    <a href="#fonts"><span class="ps">فونټونه</span><span class="en">Fonts</span></a>
+    <a href="#systems"><span class="ps">سیستمونه</span><span class="en">Systems</span></a>
     <button class="inst" id="instBtn" type="button" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span class="ps">اپ</span><span class="en">App</span></button>
     <button class="lang" id="langBtn" type="button">English</button>
   </nav>
@@ -389,120 +394,96 @@ section[id],.block[id]{scroll-margin-top:110px}
     <nav class="jump" aria-label="Sections">
       <div class="jump-h"><span class="ps">پر هره برخه کلیک وکړئ، سیده به هماغې ته ورسېږئ</span><span class="en">Tap any section to jump straight to it</span></div>
       <div class="jump-grid">
+        <a href="#apps"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span><span class="ps">زموږ اپونه</span><span class="en">Our apps</span></span></a>
+        <a href="#voice"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v4"/></svg><span><span class="ps">غږیز اعلانونه</span><span class="en">Voice-over</span></span></a>
+        <a href="#build"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><span><span class="ps">روباټ، وېبسایټ، اپ</span><span class="en">Bots, sites &amp; apps</span></span></a>
+        <a href="#work"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg><span><span class="ps">زموږ پروژې</span><span class="en">Our work</span></span></a>
+        <a href="typing.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg><span><span class="ps">ټایپ لوبه</span><span class="en">Typing game</span></span></a>
+        <a href="#fonts"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4h4l6 16M7 14h10"/></svg><span><span class="ps">پښتو فونټونه</span><span class="en">Pashto fonts</span></span></a>
+        <a href="#sponsor"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg><span><span class="ps">سپانسر</span><span class="en">Sponsored ads</span></span></a>
+        <a href="#design"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/></svg><span><span class="ps">ډیزاین او موشن</span><span class="en">Design & motion</span></span></a>
         <a href="#clinic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C10.5 4 8 3.5 6.5 4.5S4 8 4.7 10.5c.5 1.8.8 3.5 1 5.5.2 2 .6 4 1.8 4s1.5-2.2 2-4.2c.3-1.2.9-1.8 2.5-1.8s2.2.6 2.5 1.8c.5 2 .8 4.2 2 4.2s1.6-2 1.8-4c.2-2 .5-3.7 1-5.5C20 8 19 5.5 17.5 4.5S13.5 4 12 5.5z"/></svg><span><span class="ps">د غاښونو کلینیک سیستم</span><span class="en">Dental clinic system</span></span></a>
         <a href="#shop"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-5h6v5"/></svg><span><span class="ps">د دوکان او صرافۍ سیستم</span><span class="en">Shop & exchange system</span></span></a>
         <a href="#buy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h12L22 7H6.2"/></svg><span><span class="ps">څنګه یې واخلئ</span><span class="en">How to buy</span></span></a>
-        <a href="#apps"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span><span class="ps">زموږ اپونه</span><span class="en">Our apps</span></span></a>
-        <a href="#fonts"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4h4l6 16M7 14h10"/></svg><span><span class="ps">پښتو فونټونه</span><span class="en">Pashto fonts</span></span></a>
-        <a href="#design"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/></svg><span><span class="ps">ډیزاین او موشن</span><span class="en">Design & motion</span></span></a>
-        <a href="#voice"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v4"/></svg><span><span class="ps">غږیز اعلانونه</span><span class="en">Voice-over</span></span></a>
-        <a href="#sponsor"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg><span><span class="ps">سپانسر</span><span class="en">Sponsored ads</span></span></a>
-        <a href="#work"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg><span><span class="ps">زموږ پروژې</span><span class="en">Our work</span></span></a>
-        <a href="#build"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg><span><span class="ps">روباټ، وېبسایټ، اپ</span><span class="en">Bots, sites &amp; apps</span></span></a>
-        <a href="typing.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg><span><span class="ps">ټایپ لوبه</span><span class="en">Typing game</span></span></a>
       </div>
     </nav>
   </div>
 </div></section>
-<div class="wrap hero">
-  <div>
-    <span class="mono" style="text-transform:none;letter-spacing:0;font-size:14px;font-family:var(--f-ps);direction:rtl"><span class="live-dot"></span><span class="ps">کلینیکونه · دوکانونه · صرافان</span><span class="en">Clinics · Shops · Exchangers</span></span>
-    <h1><span class="ps">خپل کاروبار <em>معیاري</em> او ځان اسوده کړئ.</span><span class="en">Make your business <em>professional</em> and your life easier.</span></h1>
-    <p class="lead"><span class="ps">د غاښونو کلینیکونو، دوکانونو او صرافانو لپاره چمتو سیستمونه. په ویب، موبایل او کمپیوټر کار کوي، او د نړۍ په هر ګوټ کې یې اخیستلی شئ.</span><span class="en">Ready-made systems for dental clinics, shops and money exchangers. Works on web, Android and Windows, available anywhere in the world.</span></p>
-    <div class="cta">
-      <a class="btn pri" href="#systems"><span class="ps">سیستمونه وګورئ</span><span class="en">See the systems</span></a>
-      <a class="btn wa js-wa" data-msg="general" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">په واټساپ پوښتنه</span><span class="en">Ask on WhatsApp</span></a>
-    </div>
-    <div class="trust"><span class="ps">وړیا ډیمو</span><span class="en">Free demo</span><span class="ps">نصب او روزنه</span><span class="en">Setup &amp; training</span><span class="ps">د نړۍ په هر ګوټ کې</span><span class="en">Available worldwide</span></div>
-  </div>
-  <div class="mock" aria-hidden="true">
-    <div class="mock-top"><i></i><i></i><i></i><span class="mono">clinic · today</span></div>
-    <div class="mock-body">
-      <div class="kpis">
-        <div class="kpi"><b>18</b><span class="ps">نن ناروغان</span><span class="en">Patients today</span></div>
-        <div class="kpi"><b>42,500</b><span class="ps">عاید (افغانۍ)</span><span class="en">Revenue (AFN)</span></div>
-        <div class="kpi"><b>6</b><span class="ps">پاتې پور</span><span class="en">Unpaid</span></div>
-      </div>
-      <div class="appt">
-        <div><span><span class="ps">احمد · د غاښ پاکول</span><span class="en">Ahmad · Cleaning</span></span><span class="mono">09:30</span><span class="pill"><span class="ps">بشپړ</span><span class="en">Done</span></span></div>
-        <div><span><span class="ps">مریم · رېښه درملنه</span><span class="en">Maryam · Root canal</span></span><span class="mono">10:15</span><span class="pill w"><span class="ps">انتظار</span><span class="en">Waiting</span></span></div>
-        <div><span><span class="ps">کریم · ډکول</span><span class="en">Karim · Filling</span></span><span class="mono">11:00</span><span class="pill w"><span class="ps">انتظار</span><span class="en">Waiting</span></span></div>
-      </div>
-      <span class="mono" style="text-transform:none;font-size:11px"><span class="ps">بېلګه — ریښتیني معلومات نه دي</span><span class="en">Sample screen — not real data</span></span>
-    </div>
-  </div>
-</div>
-
-<section id="systems"><div class="wrap">
-  <div class="sh"><div><h2><span class="ps">زموږ سیستمونه</span><span class="en">Our systems</span></h2><p><span class="ps">فقط یو ځل یې واخلئ او ټول عمر ترې استفاده وکړئ، او یا میاشتنی ګډون ترلاسه کړئ!</span><span class="en">Buy once and use it for life, or get a monthly subscription!</span></p></div><span class="mono">Prices in USD</span></div>
-  <div class="products">
-
-    <article class="prod" id="clinic">
-      <div>
-        <div class="icon" style="background:color-mix(in srgb,var(--cobalt) 14%,transparent)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--cobalt)" stroke-width="1.8" stroke-linejoin="round"><path d="M12 5.5C10.5 4 8 3.5 6.5 4.5S4 8 4.7 10.5c.5 1.8.8 3.5 1 5.5.2 2 .6 4 1.8 4s1.5-2.2 2-4.2c.3-1.2.9-1.8 2.5-1.8s2.2.6 2.5 1.8c.5 2 .8 4.2 2 4.2s1.6-2 1.8-4c.2-2 .5-3.7 1-5.5C20 8 19 5.5 17.5 4.5S13.5 4 12 5.5z"/></svg></div>
-        <h3><span class="ps">د غاښونو کلینیک سیستم</span><span class="en">Dental Clinic System</span></h3>
-        <p class="sub"><span class="ps">د ناروغانو، نوبتونو، درملنې او پیسو ټول کار په یوه ځای کې.</span><span class="en">Patients, appointments, treatments and payments in one place.</span></p>
-        <ul class="feat">
-          <li><span class="ps">د ناروغانو پروفایل او د درملنې تاریخچه</span><span class="en">Patient profiles and treatment history</span></li>
-          <li><span class="ps">نوبتونه او د ورځې لیست</span><span class="en">Appointments and daily schedule</span></li>
-          <li><span class="ps">د درملنې فیس، رسیدونه او پاتې پورونه</span><span class="en">Treatment fees, receipts and unpaid balances</span></li>
-          <li><span class="ps">ورځني، میاشتني او کلني راپورونه</span><span class="en">Daily, monthly and yearly reports</span></li>
-          <li><span class="ps">څو کاروونکي (ډاکټر، منشي) له جلا اجازو سره</span><span class="en">Multiple users (doctor, receptionist) with roles</span></li>
-          <li><span class="ps">د معلوماتو بېک‌اپ</span><span class="en">Data backup</span></li>
-        </ul>
-        <div class="plat"><span>WEB</span><span>ANDROID</span><span>WINDOWS</span></div>
-      </div>
-      <div class="plans">
-        <div class="plan" hidden><b><span class="ps">میاشتنی (زموږ سرور)</span><span class="en">Monthly (hosted)</span></b><div class="price"><strong>$15</strong><span>/ month</span></div><small><span class="ps">نصب، تازه کول او بېک‌اپ زموږ پر غاړه</span><span class="en">We host, update and back up</span></small></div>
-        <div class="plan best" hidden><b><span class="ps">کلنی (زموږ سرور)</span><span class="en">Yearly (hosted)</span></b><span class="badge"><span class="ps">دوه میاشتې وړیا</span><span class="en">2 months free</span></span><div class="price"><strong>$150</strong><span>/ year</span></div><small><span class="ps">د میاشتني ټولې اسانتیاوې، ارزانه</span><span class="en">Everything in monthly, for less</span></small></div>
-        <div class="plan"><b><span class="ps">یو ځل اخیستل</span><span class="en">One-time license</span></b><div class="price"><strong>$249</strong><span>once</span></div><small><span class="ps">ستاسو په خپل کمپیوټر یا سرور، ۳ میاشتې وړیا ملاتړ</span><span class="en">On your own PC or server, 3 months free support</span></small></div>
-        <div class="actions"><a class="btn pri js-wa" data-msg="clinic" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">امر ورکړئ</span><span class="en">Order now</span></a><a class="btn js-wa" data-msg="clinic-demo" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">وړیا ډیمو وغواړئ</span><span class="en">Request a free demo</span></a></div>
-      </div>
-    </article>
-
-    <article class="prod" id="shop">
-      <div>
-        <div class="icon" style="background:color-mix(in srgb,var(--sun) 30%,transparent)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-5h6v5"/><path d="M14.5 5.5l2 1.5-2 1.5M9.5 8.5l-2-1.5 2-1.5"/></svg></div>
-        <h3><span class="ps">د دوکان او صرافۍ سیستم</span><span class="en">Shop &amp; Money-Exchange System</span></h3>
-        <p class="sub"><span class="ps">ګدام، پلور، پورونه او د اسعارو تبادله، ټول په یوه سیستم کې.</span><span class="en">Stock, sales, credit and currency exchange in one system.</span></p>
-        <ul class="feat">
-          <li><span class="ps">ګدام: د جنسونو داخلېدل، وتل او پاتې موجودي</span><span class="en">Inventory: stock in, stock out and balance</span></li>
-          <li><span class="ps">پلور او بلونه (رسید)</span><span class="en">Sales and invoices</span></li>
-          <li><span class="ps">د مشتریانو پورونه او حسابونه</span><span class="en">Customer credit and account ledgers</span></li>
-          <li><span class="ps">د اسعارو تبادله او ورځني نرخونه (افغانۍ، ډالر، کلدار، یورو…)</span><span class="en">Currency exchange with daily rates (AFN, USD, PKR, EUR…)</span></li>
-          <li><span class="ps">ورځنی صندوق، ګټه او تاوان راپور</span><span class="en">Daily cash book, profit and loss reports</span></li>
-          <li><span class="ps">څو کاروونکي او بېک‌اپ</span><span class="en">Multiple users and backup</span></li>
-        </ul>
-        <div class="plat"><span>WEB</span><span>ANDROID</span><span>WINDOWS</span></div>
-      </div>
-      <div class="plans">
-        <div class="plan"><b><span class="ps">میاشتنی (زموږ سرور)</span><span class="en">Monthly (hosted)</span></b><div class="price"><strong>$10</strong><span>/ month</span></div><small><span class="ps">نصب، تازه کول او بېک‌اپ زموږ پر غاړه</span><span class="en">We host, update and back up</span></small></div>
-        <div class="plan best"><b><span class="ps">کلنی (زموږ سرور)</span><span class="en">Yearly (hosted)</span></b><span class="badge"><span class="ps">دوه میاشتې وړیا</span><span class="en">2 months free</span></span><div class="price"><strong>$100</strong><span>/ year</span></div><small><span class="ps">د میاشتني ټولې اسانتیاوې، ارزانه</span><span class="en">Everything in monthly, for less</span></small></div>
-        <div class="plan"><b><span class="ps">یو ځل اخیستل</span><span class="en">One-time license</span></b><div class="price"><strong>$179</strong><span>once</span></div><small><span class="ps">ستاسو په خپل کمپیوټر یا سرور، ۳ میاشتې وړیا ملاتړ</span><span class="en">On your own PC or server, 3 months free support</span></small></div>
-        <div class="actions"><a class="btn pri js-wa" data-msg="shop" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">امر ورکړئ</span><span class="en">Order now</span></a><a class="btn js-wa" data-msg="shop-demo" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">وړیا ډیمو وغواړئ</span><span class="en">Request a free demo</span></a></div>
-      </div>
-    </article>
-
-  </div>
-</div></section>
-
-<section id="buy"><div class="wrap">
-  <div class="sh"><h2><span class="ps">څنګه یې واخلئ؟</span><span class="en">How to buy</span></h2><span class="mono">Worldwide</span></div>
-  <div class="steps">
-    <div class="step"><h3><span class="ps">پلان وټاکئ</span><span class="en">Pick a plan</span></h3><p><span class="ps">سیستم او پلان وټاکئ، او «امر ورکړئ» وټکوئ.</span><span class="en">Choose a system and plan, then tap “Order now”.</span></p></div>
-    <div class="step"><h3><span class="ps">واټساپ پیغام</span><span class="en">Message us</span></h3><p><span class="ps">ستاسو امر په واټساپ کې راځي. پوښتنې مو ځوابوو او وړیا ډیمو درښیو.</span><span class="en">Your order opens in WhatsApp. We answer questions and show a free demo.</span></p></div>
-    <div class="step"><h3><span class="ps">تادیه</span><span class="en">Pay</span></h3><p><span class="ps">له لاندې لارو یوه وټاکئ. د تادیې جزئیات په واټساپ کې درکول کېږي.</span><span class="en">Use any method below. Payment details are shared on WhatsApp.</span></p></div>
-    <div class="step"><h3><span class="ps">نصب او روزنه</span><span class="en">Setup &amp; training</span></h3><p><span class="ps">سیستم درته فعالوو او د کارولو طریقه درښیو.</span><span class="en">We set up your system and show you how to use it.</span></p></div>
-  </div>
-  <div class="pay"><span class="m">Payoneer</span><span class="m">USDT (TRC20)</span><span class="m">HesabPay</span><span class="m">Atoma Pay</span><p><span class="ps">د افغانستان دننه او بهر، د نړۍ له هر هېواده.</span><span class="en">Inside Afghanistan and from any country.</span></p></div>
-</div></section>
-
 <section id="apps"><div class="wrap">
   <div class="sh"><div><h2><span class="ps">زموږ اپونه</span><span class="en">Our apps</span></h2><p><span class="ps">ټول اپونه ډېر ژر په Google Play کې. تر هغې یې له همدې ځایه ډاونلوډ کړئ.</span><span class="en">All coming soon to Google Play. Until then, download them here.</span></p></div><span class="mono">Android · Free</span></div>
   <div class="apps" id="appGrid"></div>
   <p style="margin-top:16px;color:var(--muted);font-size:15px"><span class="ps">نوې نسخې او خبرونه:</span><span class="en">New versions and news:</span> <a href="https://t.me/pashtoapp" target="_blank" rel="noopener" class="mono" style="color:var(--cobalt);font-size:14px;text-transform:none">t.me/pashtoapp</a></p>
 </div></section>
-
+<section class="solo" id="voice-s"><div class="wrap">
+  <div class="block" id="voice">
+    <div class="bh"><div><h3><span class="ps">غږیز اعلانونه (نریشن)</span><span class="en">Voice-over &amp; narration</span></h3><p><span class="ps">د اعلانونو، ویډیوګانو او مستند فلمونو لپاره تر لسو زیات مشهور <b>نارینه او ښځینه</b> غږونه. نمونې یې واورئ او خپل غږ وټاکئ.</span><span class="en">10+ well-known <b>male and female</b> voices for ads, videos and documentaries. Listen and pick your voice.</span></p></div>
+      <div class="seg" role="group" aria-label="Voices"><button type="button" data-g="all" aria-pressed="true"><span class="ps">ټول</span><span class="en">All</span></button><button type="button" data-g="m" aria-pressed="false"><span class="ps">نارینه</span><span class="en">Male</span></button><button type="button" data-g="f" aria-pressed="false"><span class="ps">ښځینه</span><span class="en">Female</span></button></div></div>
+    <div class="voices" id="voiceGrid"></div>
+    <a class="btn sun js-wa" data-msg="voice" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">غږیز اعلان وغواړئ</span><span class="en">Order a voice-over</span></a>
+  </div>
+</div></section>
+<section id="build"><div class="wrap">
+  <div class="sh"><div><h2><span class="ps">ستاسو لپاره یې جوړوو</span><span class="en">We build it for you</span></h2><p><span class="ps">روباټ، وېبسایټ، ډیټابیس یا موبایل اپ: څه چې غواړئ، ستاسو د خوښې او اړتیا سره سم یې په مناسب قیمت جوړوو. خپله خبره په واټساپ راته ولیکئ، مشوره وړیا ده.</span><span class="en">Bot, website, database or mobile app: whatever you need, we build it your way at a fair price. Message us on WhatsApp, advice is free.</span></p></div><span class="mono">Bots · Web · Data · Apps</span></div>
+  <div class="svcs">
+    <article class="svc" id="bot" style="--c:#29A9EB">
+      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"/><circle cx="12" cy="3.5" r="1"/></svg></div>
+      <span class="mono svc-tag">Telegram Bot</span>
+      <h3><span class="ps">د ټلیګرام روباټ</span><span class="en">Telegram bot</span></h3>
+      <p><span class="ps">ستاسو د خوښې روباټ: ۲۴ ساعته ستاسو پر ځای کار کوي، مشتریانو ته ځواب ورکوي او کار مو اسانه کوي.</span><span class="en">A bot built your way: it works for you 24/7, answers customers and saves you time.</span></p>
+      <ul class="feat"><li><span class="ps">پلور او امرونه اخیستل، له لیست او قیمت سره</span><span class="en">Sell and take orders, with a product list and prices</span></li><li><span class="ps">چینل او ګروپ اداره کول، خبرونه او پوسټونه پخپله خپرول</span><span class="en">Manage channels and groups, auto-post news</span></li><li><span class="ps">د پوښتنو ځواب، فایل او کتاب لېږل</span><span class="en">Answer questions, send files and books</span></li><li><span class="ps">پښتو، دري او انګلیسي ژبه</span><span class="en">Pashto, Dari and English</span></li></ul>
+      <div class="demo"><p class="demo-h"><span class="ps">زموږ جوړ شوي روباټونه وګورئ: پر هر نوم کلیک وکړئ، سیده په ټلیګرام کې خلاصېږي.</span><span class="en">See bots we have built: tap a name to open it in Telegram.</span></p><div class="demo-l"><a href="https://t.me/sarrafiratebot" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">کابل صرافي روباټ</span><span class="en">Kabul Sarafi bot</span></b><small><span class="ps">د ډالر او اسعارو ورځنی نرخ</span><span class="en">Daily dollar & currency rates</span></small></span><span class="dl-u">@sarrafiratebot</span></a><a href="https://t.me/bisramtv" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">بصرام ټي وي</span><span class="en">Bisram TV</span></b><small><span class="ps">خبري چینل، روباټ یې پخپله چلوي</span><span class="en">News channel, run by our bot</span></small></span><span class="dl-u">@bisramtv</span></a><a href="https://t.me/JahanCricinfo" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">جهان کرکنفو</span><span class="en">Jahan Cricinfo</span></b><small><span class="ps">د کرکټ خبرونه، روباټ یې چلوي</span><span class="en">Cricket news, run by our bot</span></small></span><span class="dl-u">@JahanCricinfo</span></a><a href="https://t.me/technologyzdakra" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">ټکنالوژي زده کړه</span><span class="en">Technology Zdakra</span></b><small><span class="ps">د ټکنالوژۍ راپورونه، روباټ یې چلوي</span><span class="en">Tech reports, run by our bot</span></small></span><span class="dl-u">@technologyzdakra</span></a><a href="https://t.me/TZ_update" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">Technology Zdakra (English)</span><span class="en">Technology Zdakra (English)</span></b><small><span class="ps">انګلیسي ټکنالوژي چینل</span><span class="en">English tech channel</span></small></span><span class="dl-u">@TZ_update</span></a></div></div>
+      <a class="btn wa js-wa" data-msg="bot" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">روباټ وغواړئ</span><span class="en">Order a bot</span></a>
+    </article>
+    <article class="svc" id="website" style="--c:#FFC23A">
+      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div>
+      <span class="mono svc-tag">Website</span>
+      <h3><span class="ps">وېبسایټ</span><span class="en">Website</span></h3>
+      <p><span class="ps">ستاسو کاروبار، دوکان، ښوونځي یا سازمان لپاره ښکلې او چټکه وېبسایټ، چې په موبایل او کمپیوټر دواړو کې ښه ښکاري.</span><span class="en">A fast, beautiful website for your business, shop, school or organization, great on phone and computer.</span></p>
+      <ul class="feat"><li><span class="ps">خپل ډومین (لکه yourname.com) او 🔒 HTTPS</span><span class="en">Your own domain (like yourname.com) and 🔒 HTTPS</span></li><li><span class="ps">پښتو، دري او انګلیسي، له ښکلو پښتو فونټونو سره</span><span class="en">Pashto, Dari and English, with beautiful Pashto fonts</span></li><li><span class="ps">د محصولاتو لیست، ګالري، ویډیو او د واټساپ تڼۍ</span><span class="en">Product list, gallery, video and WhatsApp buttons</span></li><li><span class="ps">د ګوګل لټون لپاره چمتو</span><span class="en">Ready for Google search</span></li></ul>
+      <a class="btn wa js-wa" data-msg="website" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">وېبسایټ وغواړئ</span><span class="en">Order a website</span></a>
+    </article>
+    <article class="svc" id="database" style="--c:#3DD68C">
+      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+      <span class="mono svc-tag">Database System</span>
+      <h3><span class="ps">ډیټابیس او سیسټم</span><span class="en">Database & system</span></h3>
+      <p><span class="ps">خپل حسابونه، مشتریان، ګدام، کارکوونکي یا شاګردان په یوه منظم سیسټم کې وساتئ، او د کاغذ او کتابچې کار پای ته ورسوئ.</span><span class="en">Keep your accounts, customers, stock, staff or students in one organized system, and stop relying on paper notebooks.</span></p>
+      <ul class="feat"><li><span class="ps">د معلوماتو داخلول، لټون او چاپ</span><span class="en">Enter, search and print records</span></li><li><span class="ps">ورځني، میاشتني او کلني راپورونه</span><span class="en">Daily, monthly and yearly reports</span></li><li><span class="ps">څو کاروونکي، له جلا اجازو سره</span><span class="en">Multiple users with separate permissions</span></li><li><span class="ps">بېک‌اپ، چې معلومات مو هېڅکله ورک نه شي</span><span class="en">Backups, so your data is never lost</span></li></ul>
+      <a class="btn wa js-wa" data-msg="database" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">سیسټم وغواړئ</span><span class="en">Order a system</span></a>
+    </article>
+    <article class="svc" id="custom" style="--c:#EC4FA8">
+      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 6h4M11 18h2"/></svg></div>
+      <span class="mono svc-tag">Mobile App</span>
+      <h3><span class="ps">موبایل اپلیکېشن</span><span class="en">Mobile app</span></h3>
+      <p><span class="ps">ستاسو د کار، دوکان، ښوونځي یا سازمان لپاره ځانګړی اندروید اپ، له ډیزاین څخه تر Google Play پورې.</span><span class="en">A custom Android app for your business, shop, school or organization, from design to Google Play.</span></p>
+      <ul class="feat"><li><span class="ps">ستاسو لوګو، رنګونه او نوم</span><span class="en">Your logo, colors and name</span></li><li><span class="ps">پښتو او انګلیسي، انټرنېټ سره یا بې انټرنېټه</span><span class="en">Pashto and English, online or offline</span></li><li><span class="ps">APK فایل، او په Google Play کې خپرول</span><span class="en">APK file and Google Play publishing</span></li><li><span class="ps">وروسته تازه کول او ملاتړ</span><span class="en">Updates and support afterwards</span></li></ul>
+      <a class="btn wa js-wa" data-msg="custom" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">اپ وغواړئ</span><span class="en">Order an app</span></a>
+    </article>
+  </div>
+  <div class="flow">
+    <div><b>1</b><span class="ps">خپل نظر په واټساپ راته ولیکئ</span><span class="en">Tell us your idea on WhatsApp</span></div>
+    <div><b>2</b><span class="ps">وړیا مشوره او د قیمت اټکل</span><span class="en">Free advice and a price quote</span></div>
+    <div><b>3</b><span class="ps">جوړول، او ډیمو تاسو ته ښودل</span><span class="en">We build it and show you a demo</span></div>
+    <div><b>4</b><span class="ps">سپارل، روزنه او ملاتړ</span><span class="en">Delivery, training and support</span></div>
+  </div>
+</div></section>
+<section class="solo" id="work-s"><div class="wrap">
+  <div class="block" id="work">
+    <div class="bh"><div><h3><span class="ps">زموږ پروژې</span><span class="en">Our work</span></h3><p><span class="ps">هغه اعلانونه او ویډیوګانې چې موږ جوړې کړې. وګورئ، او خپل اعلان راته وسپارئ.</span><span class="en">Ads and videos we have made. Watch, then let us make yours.</span></p></div></div>
+    <div class="work" id="workGrid"></div>
+    <a class="btn pri js-wa" data-msg="work" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">زموږ سره اړیکه ونیسئ</span><span class="en">Contact us</span></a>
+  </div>
+</div></section>
+<section id="typing-game"><div class="wrap">
+  <a class="typing" href="typing.html">
+    <div>
+      <span class="mono">Free · Ghora Type</span>
+      <h2 style="font-size:clamp(26px,4vw,38px)"><span class="ps">پښتو ټایپ لوبه</span><span class="en">Pashto typing game</span></h2>
+      <p><span class="ps">خپل د ټایپ سرعت وازمویئ او له موټرو سره ریس وکړئ. پښتو، انګلیسي، اذکار او د الله تعالی ۹۹ نومونه.</span><span class="en">Test your typing speed and race against bots, in Pashto or English.</span></p>
+      <span class="btn pri"><span class="ps">لوبه پیل کړئ</span><span class="en">Start typing</span></span>
+    </div>
+    <div class="tdemo" aria-hidden="true">زه پښتو <span class="c">ټایپ</span> <span class="u">کوم</span><b>42 WPM</b></div>
+  </a>
+</div></section>
 <section id="fonts"><div class="wrap">
   <div class="sh"><div><h2><span class="ps">غوره پښتو فونټونه</span><span class="en">Ghora Pashto Fonts</span></h2><p><span class="ps">شپږ وړیا فونټونه چې ټول پښتو توري لري: ټ ډ ړ ږ ښ ځ څ ګ ڼ ې ۍ. خپل متن ولیکئ او وګورئ چې په هر فونټ کې څنګه ښکاري.</span><span class="en">Six free fonts with every Pashto letter. Type your own text and see how it looks.</span></p></div><span class="mono">Free · SIL OFL 1.1</span></div>
   <div class="ftester">
@@ -561,9 +542,18 @@ section[id],.block[id]{scroll-margin-top:110px}
   </div>
   <p class="fcredit"><span class="ps">پښتو توري: زاهدالله الکوزی — غوره ګرافیکس. جواز: SIL Open Font License 1.1 (وړیا کارول، حتی سوداګریز).</span><span class="en">Pashto letters by Zahid Ullah Alokozay — Ghora Graphics. License: SIL Open Font License 1.1 (free, including commercial use).</span></p>
 </div></section>
-
-<section id="ads"><div class="wrap">
-  <div class="sh"><div><h2><span class="ps">اعلانونه او تبلیغات</span><span class="en">Advertising</span></h2><p><span class="ps">ډیزاین، موشن، غږیز اعلان او سپانسر: ستاسو د برانډ ټول تبلیغات په یوه ځای کې.</span><span class="en">Design, motion, voice-over and sponsored ads: everything your brand needs, in one place.</span></p></div><span class="mono">Design · Motion · Voice · Sponsor</span></div>
+<section class="solo" id="sponsor-s"><div class="wrap">
+  <div class="block sponsor" id="sponsor">
+    <div class="sp-text">
+      <h3><span class="ps">سپانسر خدمتونه</span><span class="en">Sponsored ads</span></h3>
+      <p><span class="ps">ستاسو پاڼه، پوسټ یا ویډیو سم مخاطبینو ته رسوو: د ښار، عمر او علاقې له مخې. لږ لګښت، ډېر لیدونکي او مشتریان.</span><span class="en">We put your page, post or video in front of the right people, by city, age and interest. Small budget, more viewers and customers.</span></p>
+      <div class="chips"><span class="chip">Facebook</span><span class="chip">Instagram</span><span class="chip">YouTube</span><span class="chip">TikTok</span></div>
+      <a class="btn sun js-wa" data-msg="sponsor" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">سپانسر پیل کړئ</span><span class="en">Start a campaign</span></a>
+    </div>
+    <div class="sp-prices" id="sponsorBox"></div>
+  </div>
+</div></section>
+<section class="solo" id="design-s"><div class="wrap">
   <div id="design">
   <div class="ad design">
     <div>
@@ -583,87 +573,103 @@ section[id],.block[id]{scroll-margin-top:110px}
     </div>
   </div>
   </div>
-
-  <div class="block" id="voice">
-    <div class="bh"><div><h3><span class="ps">غږیز اعلانونه (نریشن)</span><span class="en">Voice-over &amp; narration</span></h3><p><span class="ps">د اعلانونو، ویډیوګانو او مستند فلمونو لپاره تر لسو زیات مشهور <b>نارینه او ښځینه</b> غږونه. نمونې یې واورئ او خپل غږ وټاکئ.</span><span class="en">10+ well-known <b>male and female</b> voices for ads, videos and documentaries. Listen and pick your voice.</span></p></div>
-      <div class="seg" role="group" aria-label="Voices"><button type="button" data-g="all" aria-pressed="true"><span class="ps">ټول</span><span class="en">All</span></button><button type="button" data-g="m" aria-pressed="false"><span class="ps">نارینه</span><span class="en">Male</span></button><button type="button" data-g="f" aria-pressed="false"><span class="ps">ښځینه</span><span class="en">Female</span></button></div></div>
-    <div class="voices" id="voiceGrid"></div>
-    <a class="btn sun js-wa" data-msg="voice" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">غږیز اعلان وغواړئ</span><span class="en">Order a voice-over</span></a>
-  </div>
-
-  <div class="block sponsor" id="sponsor">
-    <div class="sp-text">
-      <h3><span class="ps">سپانسر خدمتونه</span><span class="en">Sponsored ads</span></h3>
-      <p><span class="ps">ستاسو پاڼه، پوسټ یا ویډیو سم مخاطبینو ته رسوو: د ښار، عمر او علاقې له مخې. لږ لګښت، ډېر لیدونکي او مشتریان.</span><span class="en">We put your page, post or video in front of the right people, by city, age and interest. Small budget, more viewers and customers.</span></p>
-      <div class="chips"><span class="chip">Facebook</span><span class="chip">Instagram</span><span class="chip">YouTube</span><span class="chip">TikTok</span></div>
-      <a class="btn sun js-wa" data-msg="sponsor" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">سپانسر پیل کړئ</span><span class="en">Start a campaign</span></a>
+</div></section>
+<div class="wrap hero">
+  <div>
+    <span class="mono" style="text-transform:none;letter-spacing:0;font-size:14px;font-family:var(--f-ps);direction:rtl"><span class="live-dot"></span><span class="ps">کلینیکونه · دوکانونه · صرافان</span><span class="en">Clinics · Shops · Exchangers</span></span>
+    <h1><span class="ps">خپل کاروبار <em>معیاري</em> او ځان اسوده کړئ.</span><span class="en">Make your business <em>professional</em> and your life easier.</span></h1>
+    <p class="lead"><span class="ps">د غاښونو کلینیکونو، دوکانونو او صرافانو لپاره چمتو سیستمونه. په ویب، موبایل او کمپیوټر کار کوي، او د نړۍ په هر ګوټ کې یې اخیستلی شئ.</span><span class="en">Ready-made systems for dental clinics, shops and money exchangers. Works on web, Android and Windows, available anywhere in the world.</span></p>
+    <div class="cta">
+      <a class="btn pri" href="#systems"><span class="ps">سیستمونه وګورئ</span><span class="en">See the systems</span></a>
+      <a class="btn wa js-wa" data-msg="general" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">په واټساپ پوښتنه</span><span class="en">Ask on WhatsApp</span></a>
     </div>
-    <div class="sp-prices" id="sponsorBox"></div>
+    <div class="trust"><span class="ps">وړیا ډیمو</span><span class="en">Free demo</span><span class="ps">نصب او روزنه</span><span class="en">Setup &amp; training</span><span class="ps">د نړۍ په هر ګوټ کې</span><span class="en">Available worldwide</span></div>
   </div>
-
-  <div class="block" id="work">
-    <div class="bh"><div><h3><span class="ps">زموږ پروژې</span><span class="en">Our work</span></h3><p><span class="ps">هغه اعلانونه او ویډیوګانې چې موږ جوړې کړې. وګورئ، او خپل اعلان راته وسپارئ.</span><span class="en">Ads and videos we have made. Watch, then let us make yours.</span></p></div></div>
-    <div class="work" id="workGrid"></div>
-    <a class="btn pri js-wa" data-msg="work" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">زموږ سره اړیکه ونیسئ</span><span class="en">Contact us</span></a>
-  </div>
-
-</div></section>
-<section id="build"><div class="wrap">
-  <div class="sh"><div><h2><span class="ps">ستاسو لپاره یې جوړوو</span><span class="en">We build it for you</span></h2><p><span class="ps">روباټ، وېبسایټ، ډیټابیس یا موبایل اپ: څه چې غواړئ، ستاسو د خوښې او اړتیا سره سم یې په مناسب قیمت جوړوو. خپله خبره په واټساپ راته ولیکئ، مشوره وړیا ده.</span><span class="en">Bot, website, database or mobile app: whatever you need, we build it your way at a fair price. Message us on WhatsApp, advice is free.</span></p></div><span class="mono">Bots · Web · Data · Apps</span></div>
-  <div class="svcs">
-    <article class="svc" id="bot" style="--c:#29A9EB">
-      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"/><circle cx="12" cy="3.5" r="1"/></svg></div>
-      <span class="mono svc-tag">Telegram Bot</span>
-      <h3><span class="ps">د ټلیګرام روباټ</span><span class="en">Telegram bot</span></h3>
-      <p><span class="ps">ستاسو د خوښې روباټ: ۲۴ ساعته ستاسو پر ځای کار کوي، مشتریانو ته ځواب ورکوي او کار مو اسانه کوي.</span><span class="en">A bot built your way: it works for you 24/7, answers customers and saves you time.</span></p>
-      <ul class="feat"><li><span class="ps">پلور او امرونه اخیستل، له لیست او قیمت سره</span><span class="en">Sell and take orders, with a product list and prices</span></li><li><span class="ps">چینل او ګروپ اداره کول، خبرونه او پوسټونه پخپله خپرول</span><span class="en">Manage channels and groups, auto-post news</span></li><li><span class="ps">د پوښتنو ځواب، فایل او کتاب لېږل</span><span class="en">Answer questions, send files and books</span></li><li><span class="ps">پښتو، دري او انګلیسي ژبه</span><span class="en">Pashto, Dari and English</span></li></ul>
-      <div class="demo"><p class="demo-h"><span class="ps">زموږ جوړ شوي روباټونه وګورئ: پر هر نوم کلیک وکړئ، سیده په ټلیګرام کې خلاصېږي.</span><span class="en">See bots we have built: tap a name to open it in Telegram.</span></p><div class="demo-l"><a href="https://t.me/sarrafiratebot" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">کابل صرافي روباټ</span><span class="en">Kabul Sarafi bot</span></b><small><span class="ps">د ډالر او اسعارو ورځنی نرخ</span><span class="en">Daily dollar & currency rates</span></small></span><span class="dl-u">@sarrafiratebot</span></a><a href="https://t.me/bisramtv" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">بصرام ټي وي</span><span class="en">Bisram TV</span></b><small><span class="ps">خبري چینل، روباټ یې پخپله چلوي</span><span class="en">News channel, run by our bot</span></small></span><span class="dl-u">@bisramtv</span></a><a href="https://t.me/JahanCricinfo" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">جهان کرکنفو</span><span class="en">Jahan Cricinfo</span></b><small><span class="ps">د کرکټ خبرونه، روباټ یې چلوي</span><span class="en">Cricket news, run by our bot</span></small></span><span class="dl-u">@JahanCricinfo</span></a><a href="https://t.me/technologyzdakra" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">ټکنالوژي زده کړه</span><span class="en">Technology Zdakra</span></b><small><span class="ps">د ټکنالوژۍ راپورونه، روباټ یې چلوي</span><span class="en">Tech reports, run by our bot</span></small></span><span class="dl-u">@technologyzdakra</span></a><a href="https://t.me/TZ_update" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.6 2.8c.9-.3 1.6.2 1.3 1.5z"/></svg><span class="dl-t"><b><span class="ps">Technology Zdakra (English)</span><span class="en">Technology Zdakra (English)</span></b><small><span class="ps">انګلیسي ټکنالوژي چینل</span><span class="en">English tech channel</span></small></span><span class="dl-u">@TZ_update</span></a></div></div>
-      <a class="btn wa js-wa" data-msg="bot" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">روباټ وغواړئ</span><span class="en">Order a bot</span></a>
-    </article>
-    <article class="svc" id="website" style="--c:#FFC23A">
-      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div>
-      <span class="mono svc-tag">Website</span>
-      <h3><span class="ps">وېبسایټ</span><span class="en">Website</span></h3>
-      <p><span class="ps">ستاسو کاروبار، دوکان، ښوونځي یا سازمان لپاره ښکلې او چټکه وېبسایټ، چې په موبایل او کمپیوټر دواړو کې ښه ښکاري.</span><span class="en">A fast, beautiful website for your business, shop, school or organization, great on phone and computer.</span></p>
-      <ul class="feat"><li><span class="ps">خپل ډومین (لکه yourname.com) او 🔒 HTTPS</span><span class="en">Your own domain (like yourname.com) and 🔒 HTTPS</span></li><li><span class="ps">پښتو، دري او انګلیسي، له ښکلو پښتو فونټونو سره</span><span class="en">Pashto, Dari and English, with beautiful Pashto fonts</span></li><li><span class="ps">د محصولاتو لیست، ګالري، ویډیو او د واټساپ تڼۍ</span><span class="en">Product list, gallery, video and WhatsApp buttons</span></li><li><span class="ps">د ګوګل لټون لپاره چمتو</span><span class="en">Ready for Google search</span></li></ul>
-      <a class="btn wa js-wa" data-msg="website" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">وېبسایټ وغواړئ</span><span class="en">Order a website</span></a>
-    </article>
-    <article class="svc" id="database" style="--c:#3DD68C">
-      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
-      <span class="mono svc-tag">Database System</span>
-      <h3><span class="ps">ډیټابیس او سیسټم</span><span class="en">Database & system</span></h3>
-      <p><span class="ps">خپل حسابونه، مشتریان، ګدام، کارکوونکي یا شاګردان په یوه منظم سیسټم کې وساتئ، او د کاغذ او کتابچې کار پای ته ورسوئ.</span><span class="en">Keep your accounts, customers, stock, staff or students in one organized system, and stop relying on paper notebooks.</span></p>
-      <ul class="feat"><li><span class="ps">د معلوماتو داخلول، لټون او چاپ</span><span class="en">Enter, search and print records</span></li><li><span class="ps">ورځني، میاشتني او کلني راپورونه</span><span class="en">Daily, monthly and yearly reports</span></li><li><span class="ps">څو کاروونکي، له جلا اجازو سره</span><span class="en">Multiple users with separate permissions</span></li><li><span class="ps">بېک‌اپ، چې معلومات مو هېڅکله ورک نه شي</span><span class="en">Backups, so your data is never lost</span></li></ul>
-      <a class="btn wa js-wa" data-msg="database" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">سیسټم وغواړئ</span><span class="en">Order a system</span></a>
-    </article>
-    <article class="svc" id="custom" style="--c:#EC4FA8">
-      <div class="svc-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 6h4M11 18h2"/></svg></div>
-      <span class="mono svc-tag">Mobile App</span>
-      <h3><span class="ps">موبایل اپلیکېشن</span><span class="en">Mobile app</span></h3>
-      <p><span class="ps">ستاسو د کار، دوکان، ښوونځي یا سازمان لپاره ځانګړی اندروید اپ، له ډیزاین څخه تر Google Play پورې.</span><span class="en">A custom Android app for your business, shop, school or organization, from design to Google Play.</span></p>
-      <ul class="feat"><li><span class="ps">ستاسو لوګو، رنګونه او نوم</span><span class="en">Your logo, colors and name</span></li><li><span class="ps">پښتو او انګلیسي، انټرنېټ سره یا بې انټرنېټه</span><span class="en">Pashto and English, online or offline</span></li><li><span class="ps">APK فایل، او په Google Play کې خپرول</span><span class="en">APK file and Google Play publishing</span></li><li><span class="ps">وروسته تازه کول او ملاتړ</span><span class="en">Updates and support afterwards</span></li></ul>
-      <a class="btn wa js-wa" data-msg="custom" href="https://wa.me/93773233182" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span class="ps">اپ وغواړئ</span><span class="en">Order an app</span></a>
-    </article>
-  </div>
-  <div class="flow">
-    <div><b>1</b><span class="ps">خپل نظر په واټساپ راته ولیکئ</span><span class="en">Tell us your idea on WhatsApp</span></div>
-    <div><b>2</b><span class="ps">وړیا مشوره او د قیمت اټکل</span><span class="en">Free advice and a price quote</span></div>
-    <div><b>3</b><span class="ps">جوړول، او ډیمو تاسو ته ښودل</span><span class="en">We build it and show you a demo</span></div>
-    <div><b>4</b><span class="ps">سپارل، روزنه او ملاتړ</span><span class="en">Delivery, training and support</span></div>
-  </div>
-</div></section>
-<section id="typing-game"><div class="wrap">
-  <a class="typing" href="typing.html">
-    <div>
-      <span class="mono">Free · Ghora Type</span>
-      <h2 style="font-size:clamp(26px,4vw,38px)"><span class="ps">پښتو ټایپ لوبه</span><span class="en">Pashto typing game</span></h2>
-      <p><span class="ps">خپل د ټایپ سرعت وازمویئ او له موټرو سره ریس وکړئ. پښتو، انګلیسي، اذکار او د الله تعالی ۹۹ نومونه.</span><span class="en">Test your typing speed and race against bots, in Pashto or English.</span></p>
-      <span class="btn pri"><span class="ps">لوبه پیل کړئ</span><span class="en">Start typing</span></span>
+  <div class="mock" aria-hidden="true">
+    <div class="mock-top"><i></i><i></i><i></i><span class="mono">clinic · today</span></div>
+    <div class="mock-body">
+      <div class="kpis">
+        <div class="kpi"><b>18</b><span class="ps">نن ناروغان</span><span class="en">Patients today</span></div>
+        <div class="kpi"><b>42,500</b><span class="ps">عاید (افغانۍ)</span><span class="en">Revenue (AFN)</span></div>
+        <div class="kpi"><b>6</b><span class="ps">پاتې پور</span><span class="en">Unpaid</span></div>
+      </div>
+      <div class="appt">
+        <div><span><span class="ps">احمد · د غاښ پاکول</span><span class="en">Ahmad · Cleaning</span></span><span class="mono">09:30</span><span class="pill"><span class="ps">بشپړ</span><span class="en">Done</span></span></div>
+        <div><span><span class="ps">مریم · رېښه درملنه</span><span class="en">Maryam · Root canal</span></span><span class="mono">10:15</span><span class="pill w"><span class="ps">انتظار</span><span class="en">Waiting</span></span></div>
+        <div><span><span class="ps">کریم · ډکول</span><span class="en">Karim · Filling</span></span><span class="mono">11:00</span><span class="pill w"><span class="ps">انتظار</span><span class="en">Waiting</span></span></div>
+      </div>
+      <span class="mono" style="text-transform:none;font-size:11px"><span class="ps">بېلګه — ریښتیني معلومات نه دي</span><span class="en">Sample screen — not real data</span></span>
     </div>
-    <div class="tdemo" aria-hidden="true">زه پښتو <span class="c">ټایپ</span> <span class="u">کوم</span><b>42 WPM</b></div>
-  </a>
-</div></section>
+  </div>
+</div>
 
+
+
+
+
+
+<section id="systems"><div class="wrap">
+  <div class="sh"><div><h2><span class="ps">زموږ سیستمونه</span><span class="en">Our systems</span></h2><p><span class="ps">فقط یو ځل یې واخلئ او ټول عمر ترې استفاده وکړئ، او یا میاشتنی ګډون ترلاسه کړئ!</span><span class="en">Buy once and use it for life, or get a monthly subscription!</span></p></div><span class="mono">Prices in USD</span></div>
+  <div class="products">
+
+    <article class="prod" id="clinic">
+      <div>
+        <div class="icon" style="background:color-mix(in srgb,var(--cobalt) 14%,transparent)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--cobalt)" stroke-width="1.8" stroke-linejoin="round"><path d="M12 5.5C10.5 4 8 3.5 6.5 4.5S4 8 4.7 10.5c.5 1.8.8 3.5 1 5.5.2 2 .6 4 1.8 4s1.5-2.2 2-4.2c.3-1.2.9-1.8 2.5-1.8s2.2.6 2.5 1.8c.5 2 .8 4.2 2 4.2s1.6-2 1.8-4c.2-2 .5-3.7 1-5.5C20 8 19 5.5 17.5 4.5S13.5 4 12 5.5z"/></svg></div>
+        <h3><span class="ps">د غاښونو کلینیک سیستم</span><span class="en">Dental Clinic System</span></h3>
+        <p class="sub"><span class="ps">د ناروغانو، نوبتونو، درملنې او پیسو ټول کار په یوه ځای کې.</span><span class="en">Patients, appointments, treatments and payments in one place.</span></p>
+        <ul class="feat">
+          <li><span class="ps">د ناروغانو پروفایل او د درملنې تاریخچه</span><span class="en">Patient profiles and treatment history</span></li>
+          <li><span class="ps">نوبتونه او د ورځې لیست</span><span class="en">Appointments and daily schedule</span></li>
+          <li><span class="ps">د درملنې فیس، رسیدونه او پاتې پورونه</span><span class="en">Treatment fees, receipts and unpaid balances</span></li>
+          <li><span class="ps">ورځني، میاشتني او کلني راپورونه</span><span class="en">Daily, monthly and yearly reports</span></li>
+          <li><span class="ps">څو کاروونکي (ډاکټر، منشي) له جلا اجازو سره</span><span class="en">Multiple users (doctor, receptionist) with roles</span></li>
+          <li><span class="ps">د معلوماتو بېک‌اپ</span><span class="en">Data backup</span></li>
+        </ul>
+        <div class="plat"><span>WEB</span><span>ANDROID</span><span>WINDOWS</span></div>
+      </div>
+      <div class="plans">
+        <div class="plan" hidden><b><span class="ps">میاشتنی (زموږ سرور)</span><span class="en">Monthly (hosted)</span></b><div class="price"><strong>$15</strong><span>/ month</span></div><small><span class="ps">نصب، تازه کول او بېک‌اپ زموږ پر غاړه</span><span class="en">We host, update and back up</span></small></div>
+        <div class="plan best" hidden><b><span class="ps">کلنی (زموږ سرور)</span><span class="en">Yearly (hosted)</span></b><span class="badge"><span class="ps">دوه میاشتې وړیا</span><span class="en">2 months free</span></span><div class="price"><strong>$150</strong><span>/ year</span></div><small><span class="ps">د میاشتني ټولې اسانتیاوې، ارزانه</span><span class="en">Everything in monthly, for less</span></small></div>
+        <div class="plan"><b><span class="ps">یو ځل اخیستل</span><span class="en">One-time license</span></b><div class="price"><strong>$249</strong><span>once</span></div><small><span class="ps">ستاسو په خپل کمپیوټر یا سرور، ۳ میاشتې وړیا ملاتړ</span><span class="en">On your own PC or server, 3 months free support</span></small></div>
+        <div class="actions"><a class="btn pri js-wa" data-msg="clinic" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">امر ورکړئ</span><span class="en">Order now</span></a><a class="btn js-wa" data-msg="clinic-demo" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">وړیا ډیمو وغواړئ</span><span class="en">Request a free demo</span></a></div>
+      </div>
+    </article>
+
+    <article class="prod" id="shop">
+      <div>
+        <div class="icon" style="background:color-mix(in srgb,var(--sun) 30%,transparent)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-5h6v5"/><path d="M14.5 5.5l2 1.5-2 1.5M9.5 8.5l-2-1.5 2-1.5"/></svg></div>
+        <h3><span class="ps">د دوکان او صرافۍ سیستم</span><span class="en">Shop &amp; Money-Exchange System</span></h3>
+        <p class="sub"><span class="ps">ګدام، پلور، پورونه او د اسعارو تبادله، ټول په یوه سیستم کې.</span><span class="en">Stock, sales, credit and currency exchange in one system.</span></p>
+        <ul class="feat">
+          <li><span class="ps">ګدام: د جنسونو داخلېدل، وتل او پاتې موجودي</span><span class="en">Inventory: stock in, stock out and balance</span></li>
+          <li><span class="ps">پلور او بلونه (رسید)</span><span class="en">Sales and invoices</span></li>
+          <li><span class="ps">د مشتریانو پورونه او حسابونه</span><span class="en">Customer credit and account ledgers</span></li>
+          <li><span class="ps">د اسعارو تبادله او ورځني نرخونه (افغانۍ، ډالر، کلدار، یورو…)</span><span class="en">Currency exchange with daily rates (AFN, USD, PKR, EUR…)</span></li>
+          <li><span class="ps">ورځنی صندوق، ګټه او تاوان راپور</span><span class="en">Daily cash book, profit and loss reports</span></li>
+          <li><span class="ps">څو کاروونکي او بېک‌اپ</span><span class="en">Multiple users and backup</span></li>
+        </ul>
+        <div class="plat"><span>WEB</span><span>ANDROID</span><span>WINDOWS</span></div>
+      </div>
+      <div class="plans">
+        <div class="plan"><b><span class="ps">میاشتنی (زموږ سرور)</span><span class="en">Monthly (hosted)</span></b><div class="price"><strong>$10</strong><span>/ month</span></div><small><span class="ps">نصب، تازه کول او بېک‌اپ زموږ پر غاړه</span><span class="en">We host, update and back up</span></small></div>
+        <div class="plan best"><b><span class="ps">کلنی (زموږ سرور)</span><span class="en">Yearly (hosted)</span></b><span class="badge"><span class="ps">دوه میاشتې وړیا</span><span class="en">2 months free</span></span><div class="price"><strong>$100</strong><span>/ year</span></div><small><span class="ps">د میاشتني ټولې اسانتیاوې، ارزانه</span><span class="en">Everything in monthly, for less</span></small></div>
+        <div class="plan"><b><span class="ps">یو ځل اخیستل</span><span class="en">One-time license</span></b><div class="price"><strong>$179</strong><span>once</span></div><small><span class="ps">ستاسو په خپل کمپیوټر یا سرور، ۳ میاشتې وړیا ملاتړ</span><span class="en">On your own PC or server, 3 months free support</span></small></div>
+        <div class="actions"><a class="btn pri js-wa" data-msg="shop" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">امر ورکړئ</span><span class="en">Order now</span></a><a class="btn js-wa" data-msg="shop-demo" href="https://wa.me/93773233182" target="_blank" rel="noopener"><span class="ps">وړیا ډیمو وغواړئ</span><span class="en">Request a free demo</span></a></div>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+<section id="buy"><div class="wrap">
+  <div class="sh"><h2><span class="ps">څنګه یې واخلئ؟</span><span class="en">How to buy</span></h2><span class="mono">Worldwide</span></div>
+  <div class="steps">
+    <div class="step"><h3><span class="ps">پلان وټاکئ</span><span class="en">Pick a plan</span></h3><p><span class="ps">سیستم او پلان وټاکئ، او «امر ورکړئ» وټکوئ.</span><span class="en">Choose a system and plan, then tap “Order now”.</span></p></div>
+    <div class="step"><h3><span class="ps">واټساپ پیغام</span><span class="en">Message us</span></h3><p><span class="ps">ستاسو امر په واټساپ کې راځي. پوښتنې مو ځوابوو او وړیا ډیمو درښیو.</span><span class="en">Your order opens in WhatsApp. We answer questions and show a free demo.</span></p></div>
+    <div class="step"><h3><span class="ps">تادیه</span><span class="en">Pay</span></h3><p><span class="ps">له لاندې لارو یوه وټاکئ. د تادیې جزئیات په واټساپ کې درکول کېږي.</span><span class="en">Use any method below. Payment details are shared on WhatsApp.</span></p></div>
+    <div class="step"><h3><span class="ps">نصب او روزنه</span><span class="en">Setup &amp; training</span></h3><p><span class="ps">سیستم درته فعالوو او د کارولو طریقه درښیو.</span><span class="en">We set up your system and show you how to use it.</span></p></div>
+  </div>
+  <div class="pay"><span class="m">Payoneer</span><span class="m">USDT (TRC20)</span><span class="m">HesabPay</span><span class="m">Atoma Pay</span><p><span class="ps">د افغانستان دننه او بهر، د نړۍ له هر هېواده.</span><span class="en">Inside Afghanistan and from any country.</span></p></div>
+</div></section>
 </main>
 
 <footer><div class="wrap">
