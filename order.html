@@ -199,6 +199,7 @@ shop:{i:'🏪',name:'د دوکان او صرافۍ سیسټم|Shop & exchange sy
 };
 let lang='ps';
 try{const sv=localStorage.getItem('gg-lang');if(sv==='en'||sv==='ps')lang=sv}catch(e){}
+try{const ql=new URLSearchParams(location.search).get('l');if(ql==='en'||ql==='ps'){lang=ql;localStorage.setItem('gg-lang',ql)}}catch(e){}
 const T=s=>{const p=String(s).split('|');return lang==='en'?(p[1]??p[0]):p[0]};
 const NUM=n=>lang==='en'?String(n):String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

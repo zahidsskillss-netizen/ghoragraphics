@@ -838,7 +838,7 @@ section[id],.block[id]{scroll-margin-top:110px}
         "clinic-demo":"Hello, I'd like a free demo of the Dental Clinic System.",shop:"Hello, I'd like to buy the Shop & Money-Exchange System.",
         "shop-demo":"Hello, I'd like a free demo of the Shop & Money-Exchange System.",design:"Hello, I need graphic design (logo, poster, banner or social post).",motion:"Hello, I'd like a video / motion ad made.",other:"Hello, I have a question about Ghora Graphics.",custom:"Hello, I'd like a mobile app built.",bot:"Hello, I'd like a Telegram bot built.",website:"Hello, I'd like a website built.",database:"Hello, I'd like a database system built.",voice:"Hello, I need a voice-over.",sponsor:"Hello, I'd like a sponsored ad campaign.",work:"Hello, I saw your work and want an ad made."}
   };
-  function links(l){document.querySelectorAll('.js-wa').forEach(function(a){if(FORM[a.dataset.msg]){a.href=FORM[a.dataset.msg];a.removeAttribute('target');return}var m=MSG[l][a.dataset.msg]||MSG[l].general;a.href="https://wa.me/"+N+"?text="+encodeURIComponent(m)})
+  function links(l){document.querySelectorAll('.js-wa').forEach(function(a){if(FORM[a.dataset.msg]){a.href=FORM[a.dataset.msg].replace('order.html','order.html?l='+l);a.removeAttribute('target');return}var m=MSG[l][a.dataset.msg]||MSG[l].general;a.href="https://wa.me/"+N+"?text="+encodeURIComponent(m)})
     document.querySelectorAll('.js-dyn').forEach(function(a){var i=+a.dataset.i,k=a.dataset.kind,m="";
       if(k==="voice"){var v=CONFIG.voices[i];if(!v)return;var code="V-"+("0"+(i+1)).slice(-2);
         m=l==="ps"?"سلام، په «"+v.ps+"» غږ کې اعلان غواړم.\nد غږ شمېره: "+code+" ("+(v.g==="f"?"ښځینه":"نارینه")+" غږ)\n\nد اعلان متن:\n"

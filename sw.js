@@ -1,5 +1,5 @@
 /* Ghora Graphics app — offline cache. Bump VERSION when you change files. */
-var VERSION='gg-v4';
+var VERSION='gg-v5';
 var CORE=['/','/index.html','/typing.html','/order.html','/manifest.webmanifest',
  '/icons/icon-192.png','/icons/icon-512.png','/icons/maskable-512.png','/icons/apple-touch-icon.png',
  '/fonts/GhoraLalezarPashto-Regular.woff2','/fonts/GhoraBadeenPashto-Regular.woff2','/fonts/GhoraLemonadaPashto-Regular.woff2',
