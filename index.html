@@ -149,7 +149,7 @@ section{padding-block:48px}
 .app h3{font-size:24px}
 .app p{margin:6px 0 12px;color:var(--muted);font-size:16px}
 .aicon{width:76px;height:76px;border-radius:20px;display:grid;place-items:center}
-.aicon.zk{background:#123B2E}.aicon.nw{background:#151722}
+.aicon.zk{background:#123B2E}.aicon.ng{background:#fff;overflow:hidden}.aicon.ng img{width:100%;height:100%;object-fit:cover}.aicon.nw{background:#151722}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .tag2{font:600 11px var(--f-mono);border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--muted);direction:ltr}
 .tag2.live{border-color:var(--mint);color:var(--mint)}
@@ -742,10 +742,10 @@ section[id],.block[id]{scroll-margin-top:110px}
        dps:"د الله تعالی مبارک نوم د موبایل په سټاټس بار کې ښودل کېږي، او یوه شناوره تسبیح ورسره ده چې د هر اپ پر سر کار کوي.",
        den:"Shows the blessed name of Allah Ta'ala in your status bar, with a floating tasbih over any app.",
        apk:"apps/zikr-yad.apk",promo:"https://youtu.be/b_zwqiDzqN4"},
-      {icon:"nw",ps:"نوښتګر",en:"Nawakhtgar",
-       dps:"پر انځورونو د پښتو او انګلیسي متن لیکلو او ډیزاین اپ. پروژې د ‎.plp‎ فایل په بڼه ساتل کېږي.",
-       den:"Design app for writing Pashto and English text on photos. Projects save as .plp files.",
-       apk:"apps/nawakhtgar.apk",promo:"https://youtu.be/U-NRUlsuLmc"},
+      {icon:"ng",ps:"نګارلېب",en:"NigarLab",
+       dps:"پر انځورونو د پښتو، دري، عربي او انګلیسي متن لیکلو او ډیزاین اپ. پروژې د ‎.plp‎ فایل په بڼه ساتل کېږي.",
+       den:"Design app for writing Pashto, Dari, Arabic and English text on photos. Projects save as .plp files.",
+       apk:"https://github.com/zahidsskillss-netizen/khattlab/releases/latest/download/NawakhtGar-release.apk",promo:"https://youtu.be/JSk_rXB_oH4"},
       {icon:"kb",ps:"پښتو کیبورډ",en:"Pashto Keyboard",
        dps:"د پښتو ټولو تورو سره اسانه او چټک کیبورډ، د موبایل لپاره.",
        den:"A fast, easy keyboard with every Pashto letter, for your phone.",
@@ -784,6 +784,7 @@ section[id],.block[id]{scroll-margin-top:110px}
   };
 
   var ICONS={
+    ng:'<div class="aicon ng"><img src="icons/nigarlab.png" alt="" width="64" height="64"></div>',
     zk:'<div class="aicon zk"><svg width="40" height="40" viewBox="0 0 44 44"><circle cx="22" cy="22" r="17" fill="#D9A93B"/><text x="22" y="29" text-anchor="middle" font-family="Amiri,\'Noto Naskh Arabic\',serif" font-size="20" fill="#123B2E">ﷲ</text></svg></div>',
     nw:'<div class="aicon nw"><svg width="40" height="40" viewBox="0 0 44 44" fill="none"><rect x="7" y="7" width="30" height="30" stroke="#FFC23A" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="4" y="4" width="6" height="6" fill="#FFC23A"/><rect x="34" y="4" width="6" height="6" fill="#FFC23A"/><rect x="4" y="34" width="6" height="6" fill="#FFC23A"/><rect x="34" y="34" width="6" height="6" fill="#FFC23A"/><text x="22" y="29" text-anchor="middle" transform="rotate(-10 22 22)" font-family="sans-serif" font-weight="800" font-size="20" fill="#FFFFFF">N</text></svg></div>',
     kb:'<div class="aicon" style="background:#2846F0"><svg width="40" height="40" viewBox="0 0 44 44"><rect x="5" y="12" width="34" height="22" rx="4" fill="#fff"/><g fill="#2846F0"><rect x="9" y="16" width="5" height="4" rx="1"/><rect x="16" y="16" width="5" height="4" rx="1"/><rect x="23" y="16" width="5" height="4" rx="1"/><rect x="30" y="16" width="5" height="4" rx="1"/><rect x="9" y="22" width="5" height="4" rx="1"/><rect x="16" y="22" width="5" height="4" rx="1"/><rect x="23" y="22" width="5" height="4" rx="1"/><rect x="30" y="22" width="5" height="4" rx="1"/><rect x="14" y="28" width="16" height="3" rx="1"/></g></svg></div>',
