@@ -749,10 +749,6 @@ section[id],.block[id]{scroll-margin-top:110px}
       {icon:"kb",ps:"پښتو کیبورډ",en:"Pashto Keyboard",
        dps:"د پښتو ټولو تورو سره اسانه او چټک کیبورډ، د موبایل لپاره.",
        den:"A fast, easy keyboard with every Pashto letter, for your phone.",
-       apk:"",promo:""},
-      {icon:"dl",ps:"غوره ډاونلوډر",en:"Ghora Downloader",
-       dps:"ویډیوګانې او فایلونه په اسانۍ او چټکۍ سره ډاونلوډ کړئ.",
-       den:"Download videos and files quickly and easily.",
        apk:"",promo:""}
     ],
     /* غږونه: {ps:"نوم", en:"Name", g:"m" یا "f", file:"voices/m1.mp3"} */
@@ -794,7 +790,7 @@ section[id],.block[id]{scroll-margin-top:110px}
   function L(ps,en){return '<span class="ps">'+ps+'</span><span class="en">'+en+'</span>'}
   function media(u,soonPs,soonEn){
     var id=ytId(u);
-    if(id)return '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg?v=20261216" data-fb="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg?v=20261216" onload="if(this.naturalWidth<=120&&this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute(\'data-fb\')}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute(\'data-fb\')}"><button type="button" data-yt="'+id+'" aria-label="Play video"><span class="playb"></span></button>';
+    if(id)return '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg?v=20261216b" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+id+'/0.jpg\'"><button type="button" data-yt="'+id+'" aria-label="Play video"><span class="playb"></span></button>';
     if(u&&/\.(mp4|webm)$/i.test(u))return '<video src="'+u+'" controls preload="none" playsinline></video>';
     return '<div class="soonv"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'+L(soonPs,soonEn)+'</div>';
   }
