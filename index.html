@@ -741,7 +741,7 @@ section[id],.block[id]{scroll-margin-top:110px}
       {icon:"zk",ps:"ذکر یاد",en:"Zikr Yad",
        dps:"د الله تعالی مبارک نوم د موبایل په سټاټس بار کې ښودل کېږي، او یوه شناوره تسبیح ورسره ده چې د هر اپ پر سر کار کوي.",
        den:"Shows the blessed name of Allah Ta'ala in your status bar, with a floating tasbih over any app.",
-       apk:"apps/zikr-yad.apk",promo:"https://youtu.be/b_zwqiDzqN4"},
+       apk:"https://github.com/zahidsskillss-netizen/zikr-bar/releases/latest/download/ZikrYad-Universal.apk",promo:"https://youtu.be/b_zwqiDzqN4"},
       {icon:"ng",ps:"نګارلېب",en:"NigarLab",
        dps:"پر انځورونو د پښتو، دري، عربي او انګلیسي متن لیکلو او ډیزاین اپ. پروژې د ‎.plp‎ فایل په بڼه ساتل کېږي.",
        den:"Design app for writing Pashto, Dari, Arabic and English text on photos. Projects save as .plp files.",
@@ -794,7 +794,7 @@ section[id],.block[id]{scroll-margin-top:110px}
   function L(ps,en){return '<span class="ps">'+ps+'</span><span class="en">'+en+'</span>'}
   function media(u,soonPs,soonEn){
     var id=ytId(u);
-    if(id)return '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg?v=20261208" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg?v=20261208\'"><button type="button" data-yt="'+id+'" aria-label="Play video"><span class="playb"></span></button>';
+    if(id)return '<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg?v=20261216" data-fb="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg?v=20261216" onload="if(this.naturalWidth<=120&&this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute(\'data-fb\')}" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute(\'data-fb\')}"><button type="button" data-yt="'+id+'" aria-label="Play video"><span class="playb"></span></button>';
     if(u&&/\.(mp4|webm)$/i.test(u))return '<video src="'+u+'" controls preload="none" playsinline></video>';
     return '<div class="soonv"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div>'+L(soonPs,soonEn)+'</div>';
   }
