@@ -235,6 +235,14 @@ section{padding-block:48px}
 section.solo{padding-block:26px}
 section.solo .block,section.solo .ad{margin-top:0}
 #voice,#work,#sponsor,#design{scroll-margin-top:84px}
+.views{position:fixed;z-index:8;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:calc(14px + env(safe-area-inset-left,0px));display:flex;flex-direction:column-reverse;align-items:flex-start;gap:8px;direction:ltr}
+.vw-pill{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--edge);background:color-mix(in srgb,var(--sheet) 88%,transparent);backdrop-filter:blur(6px);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.vw-pill svg{color:var(--sun)}.vw-pill b{font:600 14px var(--f-mono);color:var(--sun)}
+.vw-box{min-width:190px;background:var(--sheet);border:1px solid var(--edge);border-radius:16px;padding:12px 14px;box-shadow:0 12px 30px rgba(0,0,0,.45);animation:waUp .18s ease-out}
+#site[data-lang="ps"] .vw-box{direction:rtl}
+.vw-h{font-size:13px;color:var(--muted);margin-bottom:6px}
+.vw-row{display:flex;justify-content:space-between;gap:16px;padding:5px 0;border-top:1px solid var(--line);font-size:15px}
+.vw-row b{font:600 15px var(--f-mono);color:var(--ink)}
 footer{border-top:1px solid var(--line);padding-block:24px 36px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 footer a{text-decoration:none}
@@ -679,6 +687,16 @@ section[id],.block[id]{scroll-margin-top:110px}
   <span>© 2026 <span class="ps">غوره ګرافیکس پروډکشن</span><span class="en">Ghora Graphics Production</span></span>
   <span><a class="js-wa" data-msg="general" href="https://wa.me/93773233182" target="_blank" rel="noopener">WhatsApp +93 773 233 182</a> · <a href="https://t.me/GhoraGraphicsProduction" target="_blank" rel="noopener">Telegram</a></span>
 </div></footer>
+<div class="views" id="views" hidden>
+  <button type="button" class="vw-pill" id="vwPill" aria-expanded="false" aria-controls="vwBox"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b id="vwToday">–</b><span class="ps">نن</span><span class="en">today</span></button>
+  <div class="vw-box" id="vwBox" hidden>
+    <div class="vw-h"><span class="ps">د وېبپاڼې لیدونکي</span><span class="en">Site visitors</span></div>
+    <div class="vw-row"><span class="ps">نن</span><span class="en">Today</span><b data-k="day">–</b></div>
+    <div class="vw-row"><span class="ps">دا اوونۍ</span><span class="en">This week</span><b data-k="week">–</b></div>
+    <div class="vw-row"><span class="ps">دا میاشت</span><span class="en">This month</span><b data-k="month">–</b></div>
+    <div class="vw-row"><span class="ps">ټول</span><span class="en">All time</span><b data-k="total">–</b></div>
+  </div>
+</div>
 <div class="inst-bar" id="instBar" hidden role="region" aria-label="Install app">
   <img src="icons/icon-192.png" alt="" width="48" height="48">
   <div class="ib-t"><b><span class="ps">غوره ګرافیکس اپ</span><span class="en">Ghora Graphics app</span></b><small><span class="ps">وړیا یې خپل موبایل ته نصب کړئ — چټک، او بې انټرنېټه هم خلاصېږي.</span><span class="en">Install it free on your phone — fast, and opens even offline.</span></small></div>
@@ -884,6 +902,27 @@ section[id],.block[id]{scroll-margin-top:110px}
     document.getElementById('instX').addEventListener('click',function(){bar.hidden=true;ls('gg-inst-x','1')});
     help.addEventListener('click',function(e){if(e.target===help||e.target.closest('[data-close]'))closeHelp()});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!help.hidden)closeHelp()});
+  })();
+  (function(){
+    var box=document.getElementById('views');if(!box||!window.fetch)return;
+    var NS='ghoragraphics.com',API='https://abacus.jasoncameron.dev/';
+    function part(o){var f=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kabul',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()),r={};f.forEach(function(x){r[x.type]=x.value});return r}
+    var t;try{t=part()}catch(e){var d0=new Date();t={year:''+d0.getFullYear(),month:('0'+(d0.getMonth()+1)).slice(-2),day:('0'+d0.getDate()).slice(-2)}}
+    var d=new Date(Date.UTC(+t.year,+t.month-1,+t.day)),wd=(d.getUTCDay()+6)%7,th=new Date(d);th.setUTCDate(d.getUTCDate()-wd+3);
+    var wy=th.getUTCFullYear(),wk=1+Math.round(((th-new Date(Date.UTC(wy,0,4)))/864e5-3+((new Date(Date.UTC(wy,0,4)).getUTCDay()+6)%7))/7);
+    var keys={day:'day-'+t.year+'-'+t.month+'-'+t.day,week:'week-'+wy+'-w'+('0'+wk).slice(-2),month:'month-'+t.year+'-'+t.month,total:'total'};
+    function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+    var names=Object.keys(keys);
+    Promise.all(names.map(function(n){var k=keys[n],seen=ls('gg-v-'+n)===k;
+      return fetch(API+(seen?'get/':'hit/')+NS+'/'+k,{cache:'no-store'}).then(function(r){if(r.status===404)return {value:0};if(!r.ok)throw 0;return r.json()}).then(function(j){if(!seen)ls('gg-v-'+n,k);return j.value||0})
+    })).then(function(v){
+      var fmt=function(x){try{return x.toLocaleString('en-US')}catch(e){return ''+x}};
+      names.forEach(function(n,i){var el=box.querySelector('[data-k="'+n+'"]');if(el)el.textContent=fmt(v[i])});
+      document.getElementById('vwToday').textContent=fmt(v[0]);box.hidden=false;
+    }).catch(function(){});
+    var pill=document.getElementById('vwPill'),pane=document.getElementById('vwBox');
+    pill.addEventListener('click',function(e){e.stopPropagation();pane.hidden=!pane.hidden;pill.setAttribute('aria-expanded',!pane.hidden)});
+    document.addEventListener('click',function(e){if(!pane.hidden&&!box.contains(e.target)){pane.hidden=true;pill.setAttribute('aria-expanded','false')}});
   })();
   window.ggReady=1;
 })();
