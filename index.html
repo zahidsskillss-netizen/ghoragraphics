@@ -909,14 +909,15 @@ section[id],.block[id]{scroll-margin-top:110px}
     var wy=th.getUTCFullYear(),wk=1+Math.round(((th-new Date(Date.UTC(wy,0,4)))/864e5-3+((new Date(Date.UTC(wy,0,4)).getUTCDay()+6)%7))/7);
     var keys={day:'day-'+t.year+'-'+t.month+'-'+t.day,week:'week-'+wy+'-w'+('0'+wk).slice(-2),month:'month-'+t.year+'-'+t.month,total:'total'};
     function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
-    var names=Object.keys(keys);
-    Promise.all(names.map(function(n){var k=keys[n],seen=ls('gg-v-'+n)===k;
-      return fetch(API+(seen?'get/':'hit/')+NS+'/'+k,{cache:'no-store'}).then(function(r){if(r.status===404)return {value:0};if(!r.ok)throw 0;return r.json()}).then(function(j){if(!seen)ls('gg-v-'+n,k);return j.value||0})
-    })).then(function(v){
-      var fmt=function(x){try{return x.toLocaleString('en-US')}catch(e){return ''+x}};
-      names.forEach(function(n,i){var el=box.querySelector('[data-k="'+n+'"]');if(el)el.textContent=fmt(v[i])});
-      document.getElementById('vwToday').textContent=fmt(v[0]);box.hidden=false;
-    }).catch(function(){});
+    var names=Object.keys(keys),fmt=function(x){try{return (+x).toLocaleString('en-US')}catch(e){return ''+x}};
+    function show(n,v){var el=box.querySelector('[data-k="'+n+'"]');if(el)el.textContent=fmt(v);if(n==='day')document.getElementById('vwToday').textContent=fmt(v)}
+    names.forEach(function(n){var c=ls('gg-vc-'+n);if(c){c=c.split('|');if(c[0]===keys[n])show(n,c[1])}});
+    box.hidden=false;
+    function one(n,tries){var k=keys[n],seen=ls('gg-v-'+n)===k;
+      fetch(API+(seen?'get/':'hit/')+NS+'/'+k,{cache:'no-store'}).then(function(r){if(r.status===404)return {value:0};if(!r.ok)throw 0;return r.json()})
+      .then(function(j){var v=j.value||0;if(!seen)ls('gg-v-'+n,k);ls('gg-vc-'+n,k+'|'+v);show(n,v)})
+      .catch(function(){if(tries>0)setTimeout(function(){one(n,tries-1)},3000+Math.random()*2000)})}
+    names.forEach(function(n,i){setTimeout(function(){one(n,2)},i*250)});
     var pill=document.getElementById('vwPill'),pane=document.getElementById('vwBox');
     pill.addEventListener('click',function(e){e.stopPropagation();pane.hidden=!pane.hidden;pill.setAttribute('aria-expanded',!pane.hidden)});
     document.addEventListener('click',function(e){if(!pane.hidden&&!box.contains(e.target)){pane.hidden=true;pill.setAttribute('aria-expanded','false')}});
