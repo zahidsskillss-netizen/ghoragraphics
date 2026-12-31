@@ -3,7 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>html,body{margin:0}body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>html,body{margin:0}body{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}.crs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.crs article{border:1.5px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;background:var(--sheet)}
+.crs .cr-s{font-size:40px;line-height:1.3;color:var(--sun)}
+.crs h3{font-size:20px}
+.crs p{color:var(--muted);font-size:15px;line-height:1.8}
+.crs .cr-p{font-family:var(--f-head);font-size:26px}
+.crs .cr-p small{font-size:14px;color:var(--muted);display:block;font-family:inherit}
+.crs .btn{margin-top:auto;align-self:flex-start}
+.crs .cr-all{border-color:var(--sun);box-shadow:var(--glow)}
+.cr-how{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.cr-how span{border:1px dashed var(--line);border-radius:12px;padding:8px 12px;font-size:15px}
+</style>
 <title>Ghora Graphics</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0A0E1C">
@@ -408,6 +419,7 @@ section[id],.block[id]{scroll-margin-top:110px}
         <a href="#custom"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 7v6M9 10h6"/></svg><span><span class="ps">اپ جوړول</span><span class="en">Get an app built</span></span></a>
         <a href="#work"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3z"/></svg><span><span class="ps">زموږ پروژې</span><span class="en">Our work</span></span></a>
         <a href="typing.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg><span><span class="ps">ټایپ لوبه</span><span class="en">Typing game</span></span></a>
+        <a href="#courses"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l3-1 11-11-2-2L4 18l-1 3zM14 6l2-2 4 4-2 2"/></svg><span><span class="ps">د خطاطۍ کورسونه</span><span class="en">Calligraphy courses</span></span></a>
         <a href="#fonts"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L10 4h4l6 16M7 14h10"/></svg><span><span class="ps">پښتو فونټونه</span><span class="en">Pashto fonts</span></span></a>
         <a href="#sponsor"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg><span><span class="ps">سپانسر</span><span class="en">Sponsored ads</span></span></a>
         <a href="#design"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/></svg><span><span class="ps">ډیزاین او موشن</span><span class="en">Design & motion</span></span></a>
@@ -495,6 +507,45 @@ section[id],.block[id]{scroll-margin-top:110px}
     </div>
     <div class="tdemo" aria-hidden="true">زه پښتو <span class="c">ټایپ</span> <span class="u">کوم</span><b>42 WPM</b></div>
   </a>
+</div></section>
+<section id="courses"><div class="wrap">
+  <div class="sh"><div><h2><span class="ps">د خطاطۍ کورسونه</span><span class="en">Calligraphy courses</span></h2><p><span class="ps">په کور کې، په خپل وخت، ښکلی خط زده کړئ: ویډیو وګورئ، په کتابچه کې یې ولیکئ او ورځ تر بلې خپل خط ښه کړئ.</span><span class="en">Learn beautiful writing at home, at your own pace: watch the video, copy it in your notebook, improve every day.</span></p></div></div>
+  <div class="crs">
+    <article class="">
+      <div class="cr-s" aria-hidden="true">خوش خط</div>
+      <h3><span class="ps">د پښتو نسخ خط</span><span class="en">Pashto Naskh</span></h3>
+      <p><span class="ps">د پښتو ښکلي نسخ خط زده کړه له لومړي توري تر بشپړې لیکنې — ګام په ګام ویډیوګانې.</span><span class="en">Beautiful Pashto Naskh from the first letter to full writing — step-by-step videos.</span></p>
+      <div class="cr-p"><span class="ps">۳۵۰ افغانۍ</span><span class="en">350 AFN</span><small><span class="ps">د موبایل کارت له لارې یې بیه لږ زیاته ده</span><span class="en">slightly more by mobile top-up card</span></small></div>
+      <a class="btn pri" href="https://t.me/GhoraGraphicsBot?start=naskh" target="_blank" rel="noopener"><span class="ps">په ټلګرام کې یې واخلئ</span><span class="en">Buy on Telegram</span></a>
+    </article>
+    <article class="">
+      <div class="cr-s" aria-hidden="true">نستعلیق</div>
+      <h3><span class="ps">د فارسي نستعلیق خط</span><span class="en">Persian Nastaliq</span></h3>
+      <p><span class="ps">د فارسي نستعلیق ښکلی خط — د تورو شکلونه، نښلول او ښکلې لیکنه.</span><span class="en">Elegant Persian Nastaliq — letter shapes, joining and graceful writing.</span></p>
+      <div class="cr-p"><span class="ps">۳۵۰ افغانۍ</span><span class="en">350 AFN</span><small><span class="ps">د موبایل کارت له لارې یې بیه لږ زیاته ده</span><span class="en">slightly more by mobile top-up card</span></small></div>
+      <a class="btn pri" href="https://t.me/GhoraGraphicsBot?start=nastaliq" target="_blank" rel="noopener"><span class="ps">په ټلګرام کې یې واخلئ</span><span class="en">Buy on Telegram</span></a>
+    </article>
+    <article class="">
+      <div class="cr-s" aria-hidden="true"><i style="font-family:var(--f-en);font-style:italic">Aa</i></div>
+      <h3><span class="ps">انګلیسي ښکلی لاسي خط</span><span class="en">English handwriting</span></h3>
+      <p><span class="ps">خپله انګلیسي لیکنه پاکه او ښکلې کړئ — توري، کلمې او جملې.</span><span class="en">Make your English handwriting neat and beautiful — letters, words, sentences.</span></p>
+      <div class="cr-p"><span class="ps">۳۵۰ افغانۍ</span><span class="en">350 AFN</span><small><span class="ps">د موبایل کارت له لارې یې بیه لږ زیاته ده</span><span class="en">slightly more by mobile top-up card</span></small></div>
+      <a class="btn pri" href="https://t.me/GhoraGraphicsBot?start=english" target="_blank" rel="noopener"><span class="ps">په ټلګرام کې یې واخلئ</span><span class="en">Buy on Telegram</span></a>
+    </article>
+    <article class="cr-all">
+      <div class="cr-s" aria-hidden="true">🎁</div>
+      <h3><span class="ps">ټول درې کورسونه یوځای</span><span class="en">All three courses</span></h3>
+      <p><span class="ps">نسخ + نستعلیق + انګلیسي — ټول یوځای، په تخفیف سره.</span><span class="en">Naskh + Nastaliq + English — all together at a discount.</span></p>
+      <div class="cr-p"><span class="ps"><s style="opacity:.5;font-size:.7em">۱۰۵۰</s> ۹۰۰ افغانۍ</span><span class="en"><s style="opacity:.5;font-size:.7em">1050</s> 900 AFN</span><small><span class="ps">د موبایل کارت له لارې یې بیه لږ زیاته ده</span><span class="en">slightly more by mobile top-up card</span></small></div>
+      <a class="btn pri" href="https://t.me/GhoraGraphicsBot?start=all" target="_blank" rel="noopener"><span class="ps">په ټلګرام کې یې واخلئ</span><span class="en">Buy on Telegram</span></a>
+    </article>
+  </div>
+  <div class="cr-how">
+    <span><span class="ps">🎬 ټولې ویډیوګانې په خصوصي ټلګرام چینل کې</span><span class="en">🎬 All videos in a private Telegram channel</span></span>
+    <span><span class="ps">♾ یو ځل پیسې، هر وخت یې وګورئ</span><span class="en">♾ Pay once, watch anytime</span></span>
+    <span><span class="ps">📒 یوازې کتابچه او قلم پکار دي</span><span class="en">📒 Just a notebook and a pen</span></span>
+    <span><span class="ps">ℹ️ یوازې ویډیوګانې — استاد نشته</span><span class="en">ℹ️ Videos only — no teacher</span></span>
+  </div>
 </div></section>
 <section id="fonts"><div class="wrap">
   <div class="sh"><div><h2><span class="ps">غوره پښتو فونټونه</span><span class="en">Ghora Pashto Fonts</span></h2><p><span class="ps">شپږ وړیا فونټونه چې ټول پښتو توري لري: ټ ډ ړ ږ ښ ځ څ ګ ڼ ې ۍ. خپل متن ولیکئ او وګورئ چې په هر فونټ کې څنګه ښکاري.</span><span class="en">Six free fonts with every Pashto letter. Type your own text and see how it looks.</span></p></div><span class="mono">Free · SIL OFL 1.1</span></div>
